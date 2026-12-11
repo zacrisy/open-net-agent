@@ -1,27 +1,27 @@
 {
  "learning": {
-  "cycle_id": "2e75f146ee6d",
+  "cycle_id": "c28e4e1e709e",
   "topic": "EVOLUTION",
   "stage": "complete",
-  "started": 1796956419.408233,
-  "elapsed": 0.2
+  "started": 1797014443.2794232,
+  "elapsed": 0.3
  },
  "auto": {
   "enabled": false,
   "interval": 20,
   "next": null,
-  "last": 1796956419.571312,
+  "last": 1797014443.5591838,
   "last_kind": "evolve"
  },
  "metrics": {
-  "cards": 191,
-  "active": 189,
+  "cards": 194,
+  "active": 192,
   "disputed": 2,
-  "cycles": 1710,
+  "cycles": 1725,
   "topics": [
    {
     "topic": "LLM agent reliability evaluation",
-    "count": 16
+    "count": 18
    },
    {
     "topic": "Python asyncio event loop",
@@ -29,7 +29,7 @@
    },
    {
     "topic": "continual learning catastrophic forgetting",
-    "count": 25
+    "count": 26
    },
    {
     "topic": "federated learning privacy",
@@ -52,12 +52,12 @@
     "count": 21
    }
   ],
-  "avg_confidence": 0.57,
-  "sources": 108,
+  "avg_confidence": 0.58,
+  "sources": 110,
   "source_mix": [
    {
     "type": "Crossref",
-    "count": 121
+    "count": 124
    },
    {
     "type": "Hacker News",
@@ -75,83 +75,83 @@
   "feedback": 1,
   "feedback_open": 0,
   "improvements": 1,
-  "quiz": 3390,
+  "quiz": 3420,
   "retention": 1.0,
   "tiers": {
-   "hot": 191
+   "hot": 194
   }
  },
  "cycles": [
   {
-   "id": "2e75f146ee6d",
+   "id": "c28e4e1e709e",
    "topic": "EVOLUTION",
-   "started": 1796956419.4083138,
-   "finished": 1796956419.5713964,
+   "started": 1797014443.2796302,
+   "finished": 1797014443.5593333,
    "stage": "complete",
    "sources": 0,
-   "cards": 191,
+   "cards": 194,
    "new_cards": 0,
    "conflicts": 2,
    "status": "complete"
   },
   {
-   "id": "8a905e0a605b",
-   "topic": "knowledge graph construction",
-   "started": 1796956413.3907378,
-   "finished": 1796956417.4583433,
-   "stage": "complete",
-   "sources": 13,
-   "cards": 2,
-   "new_cards": 0,
-   "conflicts": 1,
-   "status": "complete"
-  },
-  {
-   "id": "80a7fec4d11e",
-   "topic": "continual learning catastrophic forgetting",
-   "started": 1796956411.3726983,
-   "finished": 1796956413.0122442,
-   "stage": "complete",
-   "sources": 13,
-   "cards": 0,
-   "new_cards": 0,
-   "conflicts": 0,
-   "status": "complete"
-  },
-  {
-   "id": "e2cf7dee146a",
-   "topic": "EVOLUTION",
-   "started": 1796956411.2076533,
-   "finished": 1796956411.3685086,
-   "stage": "complete",
-   "sources": 0,
-   "cards": 191,
-   "new_cards": 0,
-   "conflicts": 2,
-   "status": "complete"
-  },
-  {
-   "id": "3d002fe84c01",
-   "topic": "retrieval augmented generation evaluation",
-   "started": 1796956405.1902468,
-   "finished": 1796956410.0689843,
-   "stage": "complete",
-   "sources": 15,
-   "cards": 0,
-   "new_cards": 0,
-   "conflicts": 0,
-   "status": "complete"
-  },
-  {
-   "id": "6dfab4701976",
-   "topic": "Python asyncio event loop",
-   "started": 1796956403.1748178,
-   "finished": 1796956404.8111455,
+   "id": "8dd763683607",
+   "topic": "semaglutide cardiovascular outcomes",
+   "started": 1797014439.2561045,
+   "finished": 1797014442.4978318,
    "stage": "complete",
    "sources": 9,
    "cards": 0,
    "new_cards": 0,
    "conflicts": 0,
+   "status": "complete"
+  },
+  {
+   "id": "aa115bf15da6",
+   "topic": "LLM agent reliability evaluation",
+   "started": 1797014437.236065,
+   "finished": 1797014439.1617584,
+   "stage": "complete",
+   "sources": 7,
+   "cards": 0,
+   "new_cards": 0,
+   "conflicts": 0,
+   "status": "complete"
+  },
+  {
+   "id": "cf58efeb0cf5",
+   "topic": "EVOLUTION",
+   "started": 1797014436.9521384,
+   "finished": 1797014437.2290618,
+   "stage": "complete",
+   "sources": 0,
+   "cards": 194,
+   "new_cards": 0,
+   "conflicts": 2,
+   "status": "complete"
+  },
+  {
+   "id": "bcb4024406fd",
+   "topic": "federated learning privacy",
+   "started": 1797014432.9310126,
+   "finished": 1797014435.9869082,
+   "stage": "complete",
+   "sources": 13,
+   "cards": 0,
+   "new_cards": 0,
+   "conflicts": 0,
+   "status": "complete"
+  },
+  {
+   "id": "51a81c7529eb",
+   "topic": "knowledge graph construction",
+   "started": 1797014430.898099,
+   "finished": 1797014432.5898817,
+   "stage": "complete",
+   "sources": 13,
+   "cards": 2,
+   "new_cards": 0,
+   "conflicts": 1,
    "status": "complete"
   }
  ],
@@ -170,6 +170,30 @@
    "claim": "谷歌知识图谱技术近年来引起了广泛关注，由于公开披露的技术资料较少，使人一时难以看清该技术的内涵和价值.从知识图谱的定义和技术架构出发，对构建知识图谱涉及的关键技术进行了自底向上的全面解析.1)对知识图谱的定义和内涵进行了说明，并给出了构建知识图谱的技术框架，按照输入的知识素材的抽象程度将其划分为3个层次：信息抽取层、知识融合层和知识加工层;2)分别对每个层次涉及的关键技术的研究现状进行分类说明，逐步揭示知识图谱技术的奥秘，及其与相关学科领域的关系;3)对知识图谱构建技术当前面临的重大挑战和关键问题进行了总结.",
    "source_type": "Crossref",
    "confidence": 0.452,
+   "status": "active"
+  },
+  {
+   "id": "kc-bf636972d6",
+   "topic": "LLM agent reliability evaluation",
+   "claim": "The reliability of such agents, however, depends on several factors, including the selection of appropriate tools, the generation of valid arguments, the successful execution of actions, and the correct interpretation of the returned outputs.",
+   "source_type": "Crossref",
+   "confidence": 0.515,
+   "status": "active"
+  },
+  {
+   "id": "kc-451c7524fc",
+   "topic": "LLM agent reliability evaluation",
+   "claim": "A reliability evaluation framework is also proposed that assesses age",
+   "source_type": "Crossref",
+   "confidence": 0.577,
+   "status": "active"
+  },
+  {
+   "id": "kc-ea443186e0",
+   "topic": "continual learning catastrophic forgetting",
+   "claim": "Mitigating Catastrophic Forgetting in Continual Learning for Natural Language Processing Tasks",
+   "source_type": "Crossref",
+   "confidence": 0.686,
    "status": "active"
   },
   {
@@ -227,30 +251,6 @@
    "source_type": "Crossref",
    "confidence": 0.577,
    "status": "active"
-  },
-  {
-   "id": "kc-a38f76eb40",
-   "topic": "continual learning catastrophic forgetting",
-   "claim": "This PRISMA-guided systematic review investigates the mechanisms of catastrophic forgetting, evaluates mitigation strategies and their generalizability, and identifies methodological limitations and future research priorities.",
-   "source_type": "Crossref",
-   "confidence": 0.577,
-   "status": "active"
-  },
-  {
-   "id": "kc-fef810a6ae",
-   "topic": "retrieval augmented generation evaluation",
-   "claim": "This literature review analyzes eleven evaluation frameworks for LLMs and RAG systems published between 2023 and 2025, examining their methodologies, metrics, and approaches to hallucination detection.",
-   "source_type": "Crossref",
-   "confidence": 0.515,
-   "status": "active"
-  },
-  {
-   "id": "kc-fe20d1a422",
-   "topic": "federated learning privacy",
-   "claim": "Federated learning is a distributed machine learning paradigm enabling collaborative model training across decentralized devices without transferring raw data to a central repository.",
-   "source_type": "Crossref",
-   "confidence": 0.577,
-   "status": "active"
   }
  ],
  "graph": {
@@ -265,7 +265,7 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.18653/v1/2022.emnlp-main.1",
     "source_title": "Generative Knowledge Graph Construction: A Review",
-    "x": 105.0,
+    "x": 141.0,
     "y": 0.0
    },
    {
@@ -278,8 +278,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.7544/issn1000-1239.2016.20148228",
     "source_title": "Knowledge Graph Construction Techniques",
-    "x": 102.36743077909148,
-    "y": 23.364698065413013
+    "x": 137.46483561763714,
+    "y": 31.37545168784033
    },
    {
     "id": "kc-adcac89c4a",
@@ -291,8 +291,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.54254/2755-2721/4/2023361",
     "source_title": "A review on the construction and application of medical knowledge graph",
-    "x": 94.60173112975401,
-    "y": 45.5577926073436
+    "x": 127.03661037424109,
+    "y": 61.1776072155757
    },
    {
     "id": "kc-5597597d70",
@@ -304,8 +304,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.54254/2755-2721/4/2023361",
     "source_title": "A review on the construction and application of medical knowledge graph",
-    "x": 82.09230565914314,
-    "y": 65.46642919516701
+    "x": 110.23823902799221,
+    "y": 87.91206206208142
    },
    {
     "id": "kc-8c574c183b",
@@ -317,8 +317,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.18653/v1/2022.emnlp-main.1",
     "source_title": "Generative Knowledge Graph Construction: A Review",
-    "x": 65.46642919516702,
-    "y": 82.09230565914314
+    "x": 87.91206206208143,
+    "y": 110.23823902799221
    },
    {
     "id": "kc-423f0f18e2",
@@ -330,8 +330,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.18653/v1/2022.emnlp-main.1",
     "source_title": "Generative Knowledge Graph Construction: A Review",
-    "x": 45.55779260734361,
-    "y": 94.60173112975401
+    "x": 61.177607215575705,
+    "y": 127.03661037424109
    },
    {
     "id": "kc-ca1c801090",
@@ -343,8 +343,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=48981136",
     "source_title": "Launch HN: Bloomy (YC S26) – AI-powered mastery learning for K-12",
-    "x": 23.364698065413016,
-    "y": 102.36743077909148
+    "x": 31.375451687840336,
+    "y": 137.46483561763714
    },
    {
     "id": "kc-f4d900056a",
@@ -356,8 +356,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=48981136",
     "source_title": "Launch HN: Bloomy (YC S26) – AI-powered mastery learning for K-12",
-    "x": 6.429395695523604e-15,
-    "y": 105.0
+    "x": 8.63375993398884e-15,
+    "y": 141.0
    },
    {
     "id": "kc-7d3921bef7",
@@ -369,8 +369,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.59350/1a4tv-e9903",
     "source_title": "Automated Knowledge Graph Construction with Large Language Models",
-    "x": -23.364698065413005,
-    "y": 102.36743077909148
+    "x": -31.37545168784032,
+    "y": 137.46483561763714
    },
    {
     "id": "kc-6858de8ca2",
@@ -382,8 +382,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.59350/1a4tv-e9903",
     "source_title": "Automated Knowledge Graph Construction with Large Language Models",
-    "x": -45.5577926073436,
-    "y": 94.60173112975401
+    "x": -61.17760721557569,
+    "y": 127.03661037424109
    },
    {
     "id": "kc-67084aa71f",
@@ -395,8 +395,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.5220/0010055301530160",
     "source_title": "Cold Start of Enterprise Knowledge Graph Construction",
-    "x": -65.46642919516701,
-    "y": 82.09230565914314
+    "x": -87.91206206208142,
+    "y": 110.23823902799222
    },
    {
     "id": "kc-4f7d540e73",
@@ -408,8 +408,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.7717/peerj-cs.2768/fig-2",
     "source_title": "Figure 2: Knowledge graph construction process.",
-    "x": -82.0923056591431,
-    "y": 65.46642919516707
+    "x": -110.23823902799215,
+    "y": 87.91206206208149
    },
    {
     "id": "kc-4299879fe8",
@@ -421,8 +421,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1162/qss_a_00226/v1/review1",
     "source_title": "Review for \"Wikinformetrics: Construction and description of an open Wikipedia knowledge graph dataset for informetric purposes\"",
-    "x": -94.601731129754,
-    "y": 45.557792607343615
+    "x": -127.03661037424108,
+    "y": 61.17760721557571
    },
    {
     "id": "kc-f44787f5f5",
@@ -434,8 +434,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.21203/rs.3.rs-2589475/v2",
     "source_title": "WITHDRAWN: Document-Level Relation Extraction based Knowledge Graph Construction for Industrial Domain",
-    "x": -102.36743077909149,
-    "y": 23.36469806541298
+    "x": -137.46483561763714,
+    "y": 31.375451687840286
    },
    {
     "id": "kc-760b6ab19f",
@@ -447,8 +447,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.21203/rs.3.rs-2589475/v2",
     "source_title": "WITHDRAWN: Document-Level Relation Extraction based Knowledge Graph Construction for Industrial Domain",
-    "x": -105.0,
-    "y": 1.2858791391047208e-14
+    "x": -141.0,
+    "y": 1.726751986797768e-14
    },
    {
     "id": "kc-f18f1dfb61",
@@ -460,8 +460,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1109/cse-euc.2017.181",
     "source_title": "Review of Development and Construction of Uyghur Knowledge Graph",
-    "x": -102.36743077909149,
-    "y": -23.364698065412952
+    "x": -137.46483561763714,
+    "y": -31.37545168784025
    },
    {
     "id": "kc-fba2939df1",
@@ -473,8 +473,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1109/cse-euc.2017.181",
     "source_title": "Review of Development and Construction of Uyghur Knowledge Graph",
-    "x": -94.60173112975401,
-    "y": -45.55779260734359
+    "x": -127.03661037424109,
+    "y": -61.17760721557568
    },
    {
     "id": "kc-b8446b1466",
@@ -486,8 +486,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.heliyon.2024.e25383",
     "source_title": "A systematic literature review of knowledge graph construction and application in education",
-    "x": -82.09230565914311,
-    "y": -65.46642919516705
+    "x": -110.23823902799217,
+    "y": -87.91206206208147
    },
    {
     "id": "kc-bcc8ffd5b5",
@@ -499,8 +499,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.heliyon.2024.e25383",
     "source_title": "A systematic literature review of knowledge graph construction and application in education",
-    "x": -65.46642919516704,
-    "y": -82.09230565914312
+    "x": -87.91206206208145,
+    "y": -110.2382390279922
    },
    {
     "id": "kc-2b80e6da65",
@@ -512,8 +512,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.cageo.2022.105082",
     "source_title": "Knowledge graph construction and application in geosciences: A review",
-    "x": -45.55779260734362,
-    "y": -94.601731129754
+    "x": -61.17760721557572,
+    "y": -127.03661037424108
    },
    {
     "id": "kc-06705d6a5f",
@@ -525,8 +525,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.cageo.2022.105082",
     "source_title": "Knowledge graph construction and application in geosciences: A review",
-    "x": -23.36469806541303,
-    "y": -102.36743077909148
+    "x": -31.375451687840357,
+    "y": -137.46483561763714
    },
    {
     "id": "kc-af49e0fb23",
@@ -538,8 +538,8 @@
     "source_type": "Hacker News",
     "source_url": "https://research.fb.com/publications/using-local-knowledge-graph-construction-to-scale-seq2seq-models-to-multi-document-inputs/",
     "source_title": "Local Knowledge Graph Construction to Scale Seq2Seq Models",
-    "x": -1.928818708657081e-14,
-    "y": -105.0
+    "x": -2.590127980196652e-14,
+    "y": -141.0
    },
    {
     "id": "kc-a6ed9cd933",
@@ -551,8 +551,8 @@
     "source_type": "arXiv",
     "source_url": "https://arxiv.org/abs/1906.05317",
     "source_title": "Comet: Commonsense Transformers for Automatic Knowledge Graph Construction",
-    "x": 23.3646980654129,
-    "y": -102.3674307790915
+    "x": 31.37545168784018,
+    "y": -137.46483561763716
    },
    {
     "id": "kc-7793a9b79a",
@@ -564,8 +564,8 @@
     "source_type": "Hacker News",
     "source_url": "https://www.mdpi.com/2227-7390/11/23/4852",
     "source_title": "Event-Centric Temporal Knowledge Graph Construction: A Survey",
-    "x": 45.557792607343586,
-    "y": -94.60173112975403
+    "x": 61.17760721557567,
+    "y": -127.03661037424112
    },
    {
     "id": "kc-60f59605ae",
@@ -577,8 +577,8 @@
     "source_type": "arXiv",
     "source_url": "https://arxiv.org/abs/2510.20345",
     "source_title": "LLM-empowered knowledge graph construction: A survey",
-    "x": 65.46642919516701,
-    "y": -82.09230565914314
+    "x": 87.9120620620814,
+    "y": -110.23823902799222
    },
    {
     "id": "kc-2105554487",
@@ -590,8 +590,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1007/978-3-030-12375-8",
     "source_title": "Domain-Specific Knowledge Graph Construction",
-    "x": 82.09230565914312,
-    "y": -65.46642919516704
+    "x": 110.2382390279922,
+    "y": -87.91206206208145
    },
    {
     "id": "kc-3133e591e9",
@@ -603,8 +603,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1145/3618295",
     "source_title": "A Comprehensive Survey on Automatic Knowledge Graph Construction",
-    "x": 94.60173112975403,
-    "y": -45.557792607343536
+    "x": 127.03661037424114,
+    "y": -61.177607215575605
    },
    {
     "id": "kc-1db40929de",
@@ -616,8 +616,580 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1145/3618295",
     "source_title": "A Comprehensive Survey on Automatic Knowledge Graph Construction",
-    "x": 102.36743077909146,
-    "y": -23.364698065413037
+    "x": 137.4648356176371,
+    "y": -31.375451687840364
+   },
+   {
+    "id": "kc-bf636972d6",
+    "topic": "LLM agent reliability evaluation",
+    "label": "The reliability of such agents, however, depends on several factors, including the selecti",
+    "claim": "The reliability of such agents, however, depends on several factors, including the selection of appropriate tools, the generation of valid arguments, the successful execution of actions, and the correct interpretation of the returned outputs.",
+    "status": "active",
+    "confidence": 0.515,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.51584/ijrias.2026.11110079",
+    "source_title": "Evaluating Tool Selection and Execution Reliability in LLM-Based Agents: A Survey",
+    "x": 133.0,
+    "y": 0.0
+   },
+   {
+    "id": "kc-451c7524fc",
+    "topic": "LLM agent reliability evaluation",
+    "label": "A reliability evaluation framework is also proposed that assesses age",
+    "claim": "A reliability evaluation framework is also proposed that assesses age",
+    "status": "active",
+    "confidence": 0.577,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.51584/ijrias.2026.11110079",
+    "source_title": "Evaluating Tool Selection and Execution Reliability in LLM-Based Agents: A Survey",
+    "x": 124.97911856452582,
+    "y": 45.48867906231394
+   },
+   {
+    "id": "kc-d0c035a3e6",
+    "topic": "LLM agent reliability evaluation",
+    "label": "An agent is defined by its capacity to close the perception-action loop: perceiving enviro",
+    "claim": "An agent is defined by its capacity to close the perception-action loop: perceiving environments, reasoning about underspecified goals, and executing actions via external tools.",
+    "status": "active",
+    "confidence": 0.515,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.36227/techrxiv.177222530.04005985/v1",
+    "source_title": "The Evaluation Challenge of Agency: Reliability, Contamination, and Evolution in LLM Agents",
+    "x": 101.88391093482407,
+    "y": 85.49075208830972
+   },
+   {
+    "id": "kc-2e03e1d7e1",
+    "topic": "LLM agent reliability evaluation",
+    "label": "This paper provides an analysis of the state-of-the-art in LLM agent evaluation.",
+    "claim": "This paper provides an analysis of the state-of-the-art in LLM agent evaluation.",
+    "status": "active",
+    "confidence": 0.64,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.36227/techrxiv.177222530.04005985/v1",
+    "source_title": "The Evaluation Challenge of Agency: Reliability, Contamination, and Evolution in LLM Agents",
+    "x": 66.50000000000001,
+    "y": 115.18137870333034
+   },
+   {
+    "id": "kc-77196a8a40",
+    "topic": "LLM agent reliability evaluation",
+    "label": "Adapted ROBINS-I + disclosure schema + thematic synthesis.",
+    "claim": "Adapted ROBINS-I + disclosure schema + thematic synthesis.",
+    "status": "active",
+    "confidence": 0.452,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.17605/osf.io/r6cnq",
+    "source_title": "Reliability and Risk-of-Bias in the Evaluation of LLM-based Agents: A Systematic Literature Review",
+    "x": 23.095207629701743,
+    "y": 130.97943115062367
+   },
+   {
+    "id": "kc-bd43087c3a",
+    "topic": "LLM agent reliability evaluation",
+    "label": "Systematic literature review (PRISMA 2020) on the reliability and evaluation of LLM-based ",
+    "claim": "Systematic literature review (PRISMA 2020) on the reliability and evaluation of LLM-based agents.",
+    "status": "active",
+    "confidence": 0.577,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.17605/osf.io/r6cnq",
+    "source_title": "Reliability and Risk-of-Bias in the Evaluation of LLM-based Agents: A Systematic Literature Review",
+    "x": -23.09520762970173,
+    "y": 130.97943115062367
+   },
+   {
+    "id": "kc-51e9ee9008",
+    "topic": "LLM agent reliability evaluation",
+    "label": "Prevailing evaluation approaches, which measure only end-to-end task success, offer limite",
+    "claim": "Prevailing evaluation approaches, which measure only end-to-end task success, offer limited insight into how these failures arise or how effectively agents recover from them.",
+    "status": "active",
+    "confidence": 0.568,
+    "source_type": "arXiv",
+    "source_url": "https://doi.org/10.48550/arxiv.2602.19843",
+    "source_title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
+    "x": -66.49999999999997,
+    "y": 115.18137870333035
+   },
+   {
+    "id": "kc-167019cb8a",
+    "topic": "LLM agent reliability evaluation",
+    "label": "To bridge this gap, we propose MAS-FIRE, a systematic framework for fault injection and re",
+    "claim": "To bridge this gap, we propose MAS-FIRE, a systematic framework for fault injection and reliability evaluation of MAS.",
+    "status": "active",
+    "confidence": 0.636,
+    "source_type": "arXiv",
+    "source_url": "https://doi.org/10.48550/arxiv.2602.19843",
+    "source_title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
+    "x": -101.88391093482406,
+    "y": 85.49075208830975
+   },
+   {
+    "id": "kc-59e9f2a942",
+    "topic": "LLM agent reliability evaluation",
+    "label": "Existing benchmarks for tool-using LLM agents primarily report single-run success rates an",
+    "claim": "Existing benchmarks for tool-using LLM agents primarily report single-run success rates and miss reliability properties required in production.",
+    "status": "active",
+    "confidence": 0.636,
+    "source_type": "arXiv",
+    "source_url": "https://doi.org/10.48550/arxiv.2601.06112",
+    "source_title": "ReliabilityBench: Evaluating LLM Agent Reliability Under Production-Like Stress Conditions",
+    "x": -124.9791185645258,
+    "y": 45.48867906231396
+   },
+   {
+    "id": "kc-63b34d8ffc",
+    "topic": "LLM agent reliability evaluation",
+    "label": "We introduce \\textbf{ReliabilityBench}, a benchmark for evaluating agent reliability acros",
+    "claim": "We introduce \\textbf{ReliabilityBench}, a benchmark for evaluating agent reliability across three dimensions: (i) consistency under repeated execution using $\\mathrm{pass}^k$, (ii) robustness to semantically equivalent task perturbations at intensity $ε$, and (iii) fault tolerance under controlled tool/API failures at intensity $λ$.",
+    "status": "active",
+    "confidence": 0.636,
+    "source_type": "arXiv",
+    "source_url": "https://doi.org/10.48550/arxiv.2601.06112",
+    "source_title": "ReliabilityBench: Evaluating LLM Agent Reliability Under Production-Like Stress Conditions",
+    "x": -133.0,
+    "y": 1.6287802428659797e-14
+   },
+   {
+    "id": "kc-fbc4804534",
+    "topic": "LLM agent reliability evaluation",
+    "label": "This paper presents a structured narrative review and conceptual synthesis of reliability ",
+    "claim": "This paper presents a structured narrative review and conceptual synthesis of reliability evaluation for LLMbased agents.",
+    "status": "active",
+    "confidence": 0.577,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.5281/zenodo.23283517",
+    "source_title": "Evaluating Reliability of LLM-Based Agentic AI Systems: A Failure Taxonomy and the Agent Reliability Assurance Framework",
+    "x": -124.97911856452582,
+    "y": -45.488679062313935
+   },
+   {
+    "id": "kc-4472afd11a",
+    "topic": "LLM agent reliability evaluation",
+    "label": "It organises representative benchmarks by environment, task horizon, interaction type and ",
+    "claim": "It organises representative benchmarks by environment, task horizon, interaction type and reliability signal; synthesises recurring failures into six families—planning and reasoning, grounding and perception, tool use, memory and context, multi-agent coordination, and safety and security; and proposes the Agent Reliability Assurance Framework (ARAF).",
+    "status": "active",
+    "confidence": 0.577,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.5281/zenodo.23283517",
+    "source_title": "Evaluating Reliability of LLM-Based Agentic AI Systems: A Failure Taxonomy and the Agent Reliability Assurance Framework",
+    "x": -101.88391093482412,
+    "y": -85.49075208830968
+   },
+   {
+    "id": "kc-cb51e9552c",
+    "topic": "LLM agent reliability evaluation",
+    "label": "Production LLM agents are evaluated repeatedly as they evolve, but full agent benchmarks a",
+    "claim": "Production LLM agents are evaluated repeatedly as they evolve, but full agent benchmarks are costly to rerun.",
+    "status": "active",
+    "confidence": 0.636,
+    "source_type": "arXiv",
+    "source_url": "http://arxiv.org/abs/2609.21267v1",
+    "source_title": "Efficient Benchmarking in Production: A Study of an Evolving LLM Agent",
+    "x": -66.50000000000006,
+    "y": -115.18137870333031
+   },
+   {
+    "id": "kc-da1c5343ff",
+    "topic": "LLM agent reliability evaluation",
+    "label": "We study efficient recurring evaluation for a production analytics agent serving tens of t",
+    "claim": "We study efficient recurring evaluation for a production analytics agent serving tens of thousands of monthly active users and report first-hand deployment experience.",
+    "status": "active",
+    "confidence": 0.636,
+    "source_type": "arXiv",
+    "source_url": "http://arxiv.org/abs/2609.21267v1",
+    "source_title": "Efficient Benchmarking in Production: A Study of an Evolving LLM Agent",
+    "x": -23.095207629701733,
+    "y": -130.97943115062367
+   },
+   {
+    "id": "kc-177bd76775",
+    "topic": "LLM agent reliability evaluation",
+    "label": "We investigate LLM-as-a-Judge evaluation by comparing human judgments with GPT-4.1 and GPT",
+    "claim": "We investigate LLM-as-a-Judge evaluation by comparing human judgments with GPT-4.1 and GPT-5 on telecom and retail voice-agent conversations, across conversational quality and safety dimensions.",
+    "status": "active",
+    "confidence": 0.568,
+    "source_type": "arXiv",
+    "source_url": "http://arxiv.org/abs/2608.24314v2",
+    "source_title": "Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight",
+    "x": 23.095207629701687,
+    "y": -130.97943115062367
+   },
+   {
+    "id": "kc-6cf9180e84",
+    "topic": "LLM agent reliability evaluation",
+    "label": "The same interac- tions are scored under three evaluation configurations, p0, p1, and p2, ",
+    "claim": "The same interac- tions are scored under three evaluation configurations, p0, p1, and p2, to test whether automated judgments are sensitive to the evaluation setup and whether observed patterns generalize across configurations and judge models.",
+    "status": "active",
+    "confidence": 0.568,
+    "source_type": "arXiv",
+    "source_url": "http://arxiv.org/abs/2608.24314v2",
+    "source_title": "Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight",
+    "x": 66.49999999999991,
+    "y": -115.1813787033304
+   },
+   {
+    "id": "kc-d088138d8d",
+    "topic": "LLM agent reliability evaluation",
+    "label": "Still, estimating such a rare failure probability with tight confidence bounds requires pr",
+    "claim": "Still, estimating such a rare failure probability with tight confidence bounds requires prohibitively large LLM inference sizes, making standard Monte Carlo evaluation infeasible under limited compute budgets.",
+    "status": "active",
+    "confidence": 0.636,
+    "source_type": "arXiv",
+    "source_url": "http://arxiv.org/abs/2605.11209v1",
+    "source_title": "Measuring Five-Nines Reliability: Sample-Efficient LLM Evaluation in Saturated Benchmarks",
+    "x": 101.88391093482404,
+    "y": -85.49075208830976
+   },
+   {
+    "id": "kc-2a986f3602",
+    "topic": "LLM agent reliability evaluation",
+    "label": "While existing benchmarks demonstrate the near-perfect performance of large language model",
+    "claim": "While existing benchmarks demonstrate the near-perfect performance of large language models (LLMs) on various tasks, this apparent saturation often obscures the need for rigorous evaluation of their reliability.",
+    "status": "active",
+    "confidence": 0.636,
+    "source_type": "arXiv",
+    "source_url": "http://arxiv.org/abs/2605.11209v1",
+    "source_title": "Measuring Five-Nines Reliability: Sample-Efficient LLM Evaluation in Saturated Benchmarks",
+    "x": 124.97911856452582,
+    "y": -45.48867906231392
+   },
+   {
+    "id": "kc-ea443186e0",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "Mitigating Catastrophic Forgetting in Continual Learning for Natural Language Processing T",
+    "claim": "Mitigating Catastrophic Forgetting in Continual Learning for Natural Language Processing Tasks",
+    "status": "active",
+    "confidence": 0.686,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.62441/nano-ntp.v20i6.34",
+    "source_title": "Mitigating Catastrophic Forgetting in Continual Learning for Natural Language Processing Tasks",
+    "x": 146.0,
+    "y": 0.0
+   },
+   {
+    "id": "kc-7fdb771a2e",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "Catastrophic forgetting undermines the reliability of large language models (LLMs) by degr",
+    "claim": "Catastrophic forgetting undermines the reliability of large language models (LLMs) by degrading acquired knowledge, reasoning capabilities, and linguistic competence during sequential adaptation.",
+    "status": "active",
+    "confidence": 0.577,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.32604/cmes.2026.092192",
+    "source_title": "Catastrophic Forgetting in Large Language Models: From Mechanistic Understanding to Robust Continual Learning—A Systematic Review",
+    "x": 141.7575053442036,
+    "y": 34.94008698598343
+   },
+   {
+    "id": "kc-a38f76eb40",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "This PRISMA-guided systematic review investigates the mechanisms of catastrophic forgettin",
+    "claim": "This PRISMA-guided systematic review investigates the mechanisms of catastrophic forgetting, evaluates mitigation strategies and their generalizability, and identifies methodological limitations and future research priorities.",
+    "status": "active",
+    "confidence": 0.577,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.32604/cmes.2026.092192",
+    "source_title": "Catastrophic Forgetting in Large Language Models: From Mechanistic Understanding to Robust Continual Learning—A Systematic Review",
+    "x": 129.27657974536865,
+    "y": 67.8495831183902
+   },
+   {
+    "id": "kc-0db0ece73e",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "We study the relationship between catastrophic forgetting and properties of task sequences",
+    "claim": "We study the relationship between catastrophic forgetting and properties of task sequences.",
+    "status": "active",
+    "confidence": 0.636,
+    "source_type": "arXiv",
+    "source_url": "https://doi.org/10.48550/arxiv.1908.01091",
+    "source_title": "Toward Understanding Catastrophic Forgetting in Continual Learning",
+    "x": 109.28256923298076,
+    "y": 96.8159081031561
+   },
+   {
+    "id": "kc-0eebf18563",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "In particular, given a sequence of tasks, we would like to understand which properties of ",
+    "claim": "In particular, given a sequence of tasks, we would like to understand which properties of this sequence influence the error rates of continual learning algorithms trained on the sequence.",
+    "status": "active",
+    "confidence": 0.636,
+    "source_type": "arXiv",
+    "source_url": "https://doi.org/10.48550/arxiv.1908.01091",
+    "source_title": "Toward Understanding Catastrophic Forgetting in Continual Learning",
+    "x": 82.93745302274877,
+    "y": 120.15564442047383
+   },
+   {
+    "id": "kc-94c6c34b80",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "This dissertation contributes to a deeper understanding of why catastrophic forgetting occ",
+    "claim": "This dissertation contributes to a deeper understanding of why catastrophic forgetting occurs and investigates the mechanisms that enable learning models to maintain stability while acquiring new knowledge over time.",
+    "status": "active",
+    "confidence": 0.64,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.17918/00011156",
+    "source_title": "Memory that lasts",
+    "x": 51.77231350821019,
+    "y": 136.51237143207055
+   },
+   {
+    "id": "kc-9a86f26ee5",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "Catastrophic forgetting, the tendency of learning systems to lose previously acquired know",
+    "claim": "Catastrophic forgetting, the tendency of learning systems to lose previously acquired knowledge when trained on new information, remains one of the most fundamental challenges in continual learning.",
+    "status": "active",
+    "confidence": 0.686,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.17918/00011156",
+    "source_title": "Memory that lasts",
+    "x": 17.598355317277157,
+    "y": 144.93549561831588
+   },
+   {
+    "id": "kc-5f2b708f6f",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "Continual learning is a fundamental challenge in artificial intelligence (AI) that aims to",
+    "claim": "Continual learning is a fundamental challenge in artificial intelligence (AI) that aims to enable models to learn from a continuous stream of data while retaining previously acquired knowledge.",
+    "status": "active",
+    "confidence": 0.577,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.36227/techrxiv.173886426.63028528/v1",
+    "source_title": "Continual Learning: Overcoming Catastrophic Forgetting for Adaptive AI Systems",
+    "x": -17.59835531727714,
+    "y": 144.93549561831588
+   },
+   {
+    "id": "kc-e65cebd138",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "Unlike traditional machine learning, which operates in static environments, continual lear",
+    "claim": "Unlike traditional machine learning, which operates in static environments, continual learning requires algorithms to adapt incrementally to new tasks and evolving data distributions without catastrophic forgetting.",
+    "status": "active",
+    "confidence": 0.686,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.36227/techrxiv.173886426.63028528/v1",
+    "source_title": "Continual Learning: Overcoming Catastrophic Forgetting for Adaptive AI Systems",
+    "x": -51.772313508210175,
+    "y": 136.51237143207055
+   },
+   {
+    "id": "kc-7cfd4be640",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "Continual lifelong learning in neural systems",
+    "claim": "Continual lifelong learning in neural systems",
+    "status": "active",
+    "confidence": 0.577,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.33612/diss.625549871",
+    "source_title": "Continual lifelong learning in neural systems",
+    "x": -82.93745302274873,
+    "y": 120.15564442047385
+   },
+   {
+    "id": "kc-aa780fc43f",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "This ability, referred to as lifelong learning, is mediated by a rich set of neurocognitiv",
+    "claim": "This ability, referred to as lifelong learning, is mediated by a rich set of neurocognitive mechanisms that together contribute to the development and specialization of our sensorimotor skills as well as to long-term memory consolidation and retrieval.",
+    "status": "active",
+    "confidence": 0.515,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.1016/j.neunet.2019.01.012",
+    "source_title": "Continual lifelong learning with neural networks: A review",
+    "x": -109.28256923298078,
+    "y": 96.8159081031561
+   },
+   {
+    "id": "kc-d08c3713b2",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "However, lifelong learning remains a long-standing challenge for machine learning and neur",
+    "claim": "However, lifelong learning remains a long-standing challenge for machine learning and neural network models since the continual acquisition of incrementally available information from non-stationary data distributions generally leads to catastrophic forgetting or interference.",
+    "status": "active",
+    "confidence": 0.686,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.1016/j.neunet.2019.01.012",
+    "source_title": "Continual lifelong learning with neural networks: A review",
+    "x": -129.2765797453686,
+    "y": 67.84958311839029
+   },
+   {
+    "id": "kc-3af64b1f05",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "Continual learning enables models to train incrementally from an ongoing stream of data by",
+    "claim": "Continual learning enables models to train incrementally from an ongoing stream of data by learning new data as it comes while saving old experiences, which eliminates the need to collect new data with old data to be retrained together from scratch, saving time, resources, and effort.",
+    "status": "active",
+    "confidence": 0.577,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.14569/ijacsa.2025.0160414",
+    "source_title": "Mitigating Catastrophic Forgetting in Continual Learning Using the Gradient-Based Approach: A Literature Review",
+    "x": -141.7575053442036,
+    "y": 34.94008698598342
+   },
+   {
+    "id": "kc-8736732c7d",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "Continual learning, also referred to as lifelong learning, has emerged as a significant ad",
+    "claim": "Continual learning, also referred to as lifelong learning, has emerged as a significant advancement for model adaptation and generalization in deep learning with the capability to train models sequentially from a continuous stream of data across multiple tasks while retaining previously acquired knowledge.",
+    "status": "active",
+    "confidence": 0.577,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.14569/ijacsa.2025.0160414",
+    "source_title": "Mitigating Catastrophic Forgetting in Continual Learning Using the Gradient-Based Approach: A Literature Review",
+    "x": -146.0,
+    "y": -4.695718137055779e-14
+   },
+   {
+    "id": "kc-456575c107",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "I&#x27;ve been thinking about why LLM training is so expensive and why continuous learning",
+    "claim": "I&#x27;ve been thinking about why LLM training is so expensive and why continuous learning remains unsolved.",
+    "status": "active",
+    "confidence": 0.409,
+    "source_type": "Hacker News",
+    "source_url": "https://news.ycombinator.com/item?id=47552974",
+    "source_title": "Using Catastrophic Forgetting as a Knowledge Topology Probe",
+    "x": -141.75750534420362,
+    "y": -34.940086985983385
+   },
+   {
+    "id": "kc-a774b7c48c",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "Catastrophic forgetting — when fine-tuning a model on new knowledge destroys old knowledge",
+    "claim": "Catastrophic forgetting — when fine-tuning a model on new knowledge destroys old knowledge — is universally treated as a problem to minimize.",
+    "status": "active",
+    "confidence": 0.459,
+    "source_type": "Hacker News",
+    "source_url": "https://news.ycombinator.com/item?id=47552974",
+    "source_title": "Using Catastrophic Forgetting as a Knowledge Topology Probe",
+    "x": -129.27657974536868,
+    "y": -67.84958311839014
+   },
+   {
+    "id": "kc-7f2cf8b5b7",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "It trains on a single stream at batch 1, with the attention&#x2F;embedding trunk learning ",
+    "claim": "It trains on a single stream at batch 1, with the attention&#x2F;embedding trunk learning rate",
+    "status": "active",
+    "confidence": 0.409,
+    "source_type": "Hacker News",
+    "source_url": "https://news.ycombinator.com/item?id=50219762",
+    "source_title": "Show HN: Benchmarks of continual learning model trained for a month on a laptop",
+    "x": -109.28256923298079,
+    "y": -96.81590810315606
+   },
+   {
+    "id": "kc-7ca3ec5314",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "A month ago, I shared mini-AGI, an experiment in training a byte-level, continually learni",
+    "claim": "A month ago, I shared mini-AGI, an experiment in training a byte-level, continually learning language model from scratch on a single 8 GB laptop GPU (an RTX 3070).",
+    "status": "active",
+    "confidence": 0.409,
+    "source_type": "Hacker News",
+    "source_url": "https://news.ycombinator.com/item?id=50219762",
+    "source_title": "Show HN: Benchmarks of continual learning model trained for a month on a laptop",
+    "x": -82.93745302274877,
+    "y": -120.15564442047383
+   },
+   {
+    "id": "kc-04d83d7bb3",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "Many people think that we won&#x27;t reach AGI or even ASI if LLM&#x27;s don&#x27;t have s",
+    "claim": "Many people think that we won&#x27;t reach AGI or even ASI if LLM&#x27;s don&#x27;t have something called &quot;continual learning&quot;.",
+    "status": "active",
+    "confidence": 0.459,
+    "source_type": "Hacker News",
+    "source_url": "https://news.ycombinator.com/item?id=47259384",
+    "source_title": "We don't need continual learning for AGI. What top labs are currently doing",
+    "x": -51.77231350821024,
+    "y": -136.51237143207055
+   },
+   {
+    "id": "kc-1b3a360fa1",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "Basically, continual learning is the ability for an AI to learn on the job, update its neu",
+    "claim": "Basically, continual learning is the ability for an AI to learn on the job, update its neural weights in real-time, and get smarter without forgetting everything else (catastrophic forgetting).",
+    "status": "active",
+    "confidence": 0.546,
+    "source_type": "Hacker News",
+    "source_url": "https://news.ycombinator.com/item?id=47259384",
+    "source_title": "We don't need continual learning for AGI. What top labs are currently doing",
+    "x": -17.598355317277242,
+    "y": -144.93549561831588
+   },
+   {
+    "id": "kc-f03c909328",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "A Pipeline for Continual Learning Without Catastrophic Forgetting in LLMs",
+    "claim": "A Pipeline for Continual Learning Without Catastrophic Forgetting in LLMs",
+    "status": "active",
+    "confidence": 0.757,
+    "source_type": "arXiv",
+    "source_url": "https://arxiv.org/abs/2509.10518",
+    "source_title": "A Pipeline for Continual Learning Without Catastrophic Forgetting in LLMs",
+    "x": 17.598355317277186,
+    "y": -144.93549561831588
+   },
+   {
+    "id": "kc-2192758123",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "This paper presents a conceptually simple yet general and effective framework for handling",
+    "claim": "This paper presents a conceptually simple yet general and effective framework for handling catastrophic forgetting in continual learning with DNNs.",
+    "status": "active",
+    "confidence": 0.757,
+    "source_type": "arXiv",
+    "source_url": "https://doi.org/10.48550/arxiv.1904.00310",
+    "source_title": "Learn to Grow: A Continual Structure Learning Framework for Overcoming Catastrophic Forgetting",
+    "x": 51.77231350821019,
+    "y": -136.51237143207055
+   },
+   {
+    "id": "kc-fe79cc687a",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "Addressing catastrophic forgetting is one of the key challenges in continual learning wher",
+    "claim": "Addressing catastrophic forgetting is one of the key challenges in continual learning where machine learning systems are trained with sequential or streaming tasks.",
+    "status": "active",
+    "confidence": 0.757,
+    "source_type": "arXiv",
+    "source_url": "https://doi.org/10.48550/arxiv.1904.00310",
+    "source_title": "Learn to Grow: A Continual Structure Learning Framework for Overcoming Catastrophic Forgetting",
+    "x": 82.9374530227486,
+    "y": -120.15564442047392
+   },
+   {
+    "id": "kc-5587a179f6",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "Continual learning and catastrophic forgetting",
+    "claim": "Continual learning and catastrophic forgetting",
+    "status": "disputed",
+    "confidence": 0.686,
+    "source_type": "Crossref",
+    "source_url": "https://doi.org/10.1016/b978-0-443-15754-7.00073-0",
+    "source_title": "Continual learning and catastrophic forgetting",
+    "x": 109.2825692329807,
+    "y": -96.81590810315615
+   },
+   {
+    "id": "kc-a18e455b10",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "Continual learning is known for suffering from catastrophic forgetting, a phenomenon where",
+    "claim": "Continual learning is known for suffering from catastrophic forgetting, a phenomenon where earlier learned concepts are forgotten at the expense of more recent samples.",
+    "status": "active",
+    "confidence": 0.757,
+    "source_type": "arXiv",
+    "source_url": "https://openalex.org/W3123422770",
+    "source_title": "Does Continual Learning = Catastrophic Forgetting?",
+    "x": 129.27657974536865,
+    "y": -67.84958311839019
+   },
+   {
+    "id": "kc-515fe243a5",
+    "topic": "continual learning catastrophic forgetting",
+    "label": "In this work, we challenge the assumption that continual learning is inevitably associated",
+    "claim": "In this work, we challenge the assumption that continual learning is inevitably associated with catastrophic forgetting by presenting a set of tasks that surprisingly do not suffer from catastrophic forgetting when learned continually.",
+    "status": "active",
+    "confidence": 0.757,
+    "source_type": "arXiv",
+    "source_url": "https://openalex.org/W3123422770",
+    "source_title": "Does Continual Learning = Catastrophic Forgetting?",
+    "x": 141.7575053442036,
+    "y": -34.94008698598344
    },
    {
     "id": "kc-50384971f8",
@@ -629,7 +1201,7 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.64388/ire1726363",
     "source_title": "Retrieval-Augmented Generation (RAG) for Large Language Models: A Review of Retrieval, Generation and Evaluation Techniques",
-    "x": 144.0,
+    "x": 109.0,
     "y": 0.0
    },
    {
@@ -642,8 +1214,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.64388/ire1726363",
     "source_title": "Retrieval-Augmented Generation (RAG) for Large Language Models: A Review of Retrieval, Generation and Evaluation Techniques",
-    "x": 139.47597520252287,
-    "y": 35.81134375173909
+    "x": 104.58473412398021,
+    "y": 30.708848695715833
    },
    {
     "id": "kc-fef810a6ae",
@@ -655,8 +1227,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1109/sami68106.2026.11420463",
     "source_title": "Evaluation of Large Language Models Enhanced with Retrieval-Augmented Generation: A literature review",
-    "x": 126.18816192631635,
-    "y": 69.372529070647
+    "x": 91.69663507859875,
+    "y": 58.929849102660135
    },
    {
     "id": "kc-bf75869435",
@@ -668,8 +1240,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.18653/v1/2025.findings-naacl.157",
     "source_title": "MIRAGE: A Metric-Intensive Benchmark for Retrieval-Augmented Generation Evaluation",
-    "x": 104.97148234868327,
-    "y": 98.57478325373116
+    "x": 71.37982000003608,
+    "y": 82.37670360461415
    },
    {
     "id": "kc-19d8f43d37",
@@ -681,8 +1253,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.18653/v1/2025.findings-naacl.157",
     "source_title": "MIRAGE: A Metric-Intensive Benchmark for Retrieval-Augmented Generation Evaluation",
-    "x": 77.1590584769755,
-    "y": 121.58322127229017
+    "x": 45.28023641720562,
+    "y": 99.1498874936425
    },
    {
     "id": "kc-f289a2b5a9",
@@ -694,8 +1266,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.5220/0013065700003838",
     "source_title": "Benchmarking of Retrieval Augmented Generation: A Comprehensive Systematic Literature Review on Evaluation Dimensions, Evaluation Metrics and Datasets",
-    "x": 44.49844718999243,
-    "y": 136.9521383465021
+    "x": 15.512317371788077,
+    "y": 107.89053716502167
    },
    {
     "id": "kc-ad8f8b69ac",
@@ -707,8 +1279,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.5220/0013065700003838",
     "source_title": "Benchmarking of Retrieval Augmented Generation: A Comprehensive Systematic Literature Review on Evaluation Dimensions, Evaluation Metrics and Datasets",
-    "x": 9.041834812221147,
-    "y": 143.7158488936711
+    "x": -15.512317371788065,
+    "y": 107.89053716502167
    },
    {
     "id": "kc-c54063a605",
@@ -720,8 +1292,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.18653/v1/2025.findings-naacl.157",
     "source_title": "MIRAGE: A Metric-Intensive Benchmark for Retrieval-Augmented Generation Evaluation",
-    "x": -26.982909300344343,
-    "y": 141.44936410493116
+    "x": -45.28023641720561,
+    "y": 99.14988749364251
    },
    {
     "id": "kc-3d88c75a87",
@@ -733,8 +1305,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.2196/98495",
     "source_title": "Applications, Technical Characteristics, and Evaluation Approaches of Retrieval-Augmented Generation in Nursing: Scoping Review",
-    "x": -61.312217985370474,
-    "y": 130.2950955551068
+    "x": -71.37982000003606,
+    "y": 82.37670360461415
    },
    {
     "id": "kc-53f6519e49",
@@ -746,8 +1318,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.2196/98495",
     "source_title": "Applications, Technical Characteristics, and Evaluation Approaches of Retrieval-Augmented Generation in Nursing: Scoping Review",
-    "x": -91.78905452381133,
-    "y": 110.95390695971365
+    "x": -91.69663507859875,
+    "y": 58.92984910266016
    },
    {
     "id": "kc-822f488f2a",
@@ -759,8 +1331,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=41583460",
     "source_title": "Show HN: Cortex Click – LLM-Driven Developer Marketing Platform",
-    "x": -116.49844718999242,
-    "y": 84.64107633011615
+    "x": -104.58473412398021,
+    "y": 30.708848695715833
    },
    {
     "id": "kc-be8e4b0212",
@@ -772,8 +1344,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=41583460",
     "source_title": "Show HN: Cortex Click – LLM-Driven Developer Marketing Platform",
-    "x": -133.8878139679082,
-    "y": 53.009935586593656
+    "x": -109.0,
+    "y": 6.175437398436298e-14
    },
    {
     "id": "kc-a8214ca652",
@@ -785,8 +1357,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=42299349",
     "source_title": "I looked at 1000s of RAG queries to figure out the problem with semantic search",
-    "x": -142.8645169892848,
-    "y": 18.047985633259852
+    "x": -104.58473412398023,
+    "y": -30.708848695715805
    },
    {
     "id": "kc-a2c6d35353",
@@ -798,8 +1370,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=42299349",
     "source_title": "I looked at 1000s of RAG queries to figure out the problem with semantic search",
-    "x": -142.86451698928482,
-    "y": -18.047985633259817
+    "x": -91.69663507859875,
+    "y": -58.929849102660135
    },
    {
     "id": "kc-8d4f9f9e03",
@@ -811,8 +1383,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.48448/xra9-a775",
     "source_title": "A Pipeline to Bootstrap the Evaluation of Retrieval-Augmented Generation for the Automation of Systematic Reviews in Computer Science",
-    "x": -133.88781396790822,
-    "y": -53.00993558659362
+    "x": -71.37982000003609,
+    "y": -82.37670360461414
    },
    {
     "id": "kc-f7b38c74d7",
@@ -824,8 +1396,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.48448/xra9-a775",
     "source_title": "A Pipeline to Bootstrap the Evaluation of Retrieval-Augmented Generation for the Automation of Systematic Reviews in Computer Science",
-    "x": -116.49844718999248,
-    "y": -84.64107633011606
+    "x": -45.2802364172057,
+    "y": -99.14988749364247
    },
    {
     "id": "kc-c886dba568",
@@ -837,8 +1409,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.34808/tq2025/29.3/a",
     "source_title": "An Analysis of Retrieval-Augmented Generation: A Systematic Review Addressing Architectures, Components, and Evaluation",
-    "x": -91.78905452381129,
-    "y": -110.95390695971366
+    "x": -15.51231737178809,
+    "y": -107.89053716502167
    },
    {
     "id": "kc-b9a0b6002a",
@@ -850,8 +1422,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.34808/tq2025/29.3/a",
     "source_title": "An Analysis of Retrieval-Augmented Generation: A Systematic Review Addressing Architectures, Components, and Evaluation",
-    "x": -61.31221798537039,
-    "y": -130.29509555510685
+    "x": 15.51231737178805,
+    "y": -107.89053716502167
    },
    {
     "id": "kc-597b6482b3",
@@ -863,8 +1435,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1109/sami68106.2026.11420463",
     "source_title": "Evaluation of Large Language Models Enhanced with Retrieval-Augmented Generation: A literature review",
-    "x": -26.982909300344346,
-    "y": -141.44936410493116
+    "x": 45.28023641720558,
+    "y": -99.14988749364252
    },
    {
     "id": "kc-59bd20092f",
@@ -876,8 +1448,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1109/sami68106.2026.11420463",
     "source_title": "Evaluation of Large Language Models Enhanced with Retrieval-Augmented Generation: A literature review",
-    "x": 9.041834812221047,
-    "y": -143.7158488936711
+    "x": 71.37982000003602,
+    "y": -82.3767036046142
    },
    {
     "id": "kc-9087a32610",
@@ -889,8 +1461,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1007/s42979-026-05134-x",
     "source_title": "Evaluating Retrieval Augmented Generation: A Comprehensive Review of Evaluation Dimensions, Question Types, and Application",
-    "x": 44.498447189992405,
-    "y": -136.95213834650212
+    "x": 91.69663507859875,
+    "y": -58.92984910266012
    },
    {
     "id": "kc-f89f4982e3",
@@ -902,47 +1474,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1007/s42979-026-05134-x",
     "source_title": "Evaluating Retrieval Augmented Generation: A Comprehensive Review of Evaluation Dimensions, Question Types, and Application",
-    "x": 77.15905847697553,
-    "y": -121.58322127229016
-   },
-   {
-    "id": "kc-2f9d983a58",
-    "topic": "retrieval augmented generation evaluation",
-    "label": "This report is in CSV format and the data is basically impossible for a human to read beca",
-    "claim": "This report is in CSV format and the data is basically impossible for a human to read because there&#x27;s so much of it.<p>I built Open Evaluat",
-    "status": "active",
-    "confidence": 0.36,
-    "source_type": "Hacker News",
-    "source_url": "https://openevaluation.ai/",
-    "source_title": "Show HN: Open Evaluation",
-    "x": 104.97148234868321,
-    "y": -98.57478325373121
-   },
-   {
-    "id": "kc-771a8eda61",
-    "topic": "retrieval augmented generation evaluation",
-    "label": "Hey HN, this will likely interest you if you&#x27;re a) into dense data visualization or b",
-    "claim": "Hey HN, this will likely interest you if you&#x27;re a) into dense data visualization or b) trying to figure out how to measure the quality of a retrieval-augmented generation (RAG) system.<p>There&#x27;s an OSS tool called Open RAG Eval that analyzes RAG-based query-and-answer sets to generate a dense set of metrics in an &quot;evaluation report&quot;.",
-    "status": "active",
-    "confidence": 0.459,
-    "source_type": "Hacker News",
-    "source_url": "https://openevaluation.ai/",
-    "source_title": "Show HN: Open Evaluation",
-    "x": 126.1881619263163,
-    "y": -69.37252907064712
-   },
-   {
-    "id": "kc-dc8d51599c",
-    "topic": "retrieval augmented generation evaluation",
-    "label": "Hey HN, Joe and Ethan from Tonic.ai here.",
-    "claim": "Hey HN, Joe and Ethan from Tonic.ai here.",
-    "status": "active",
-    "confidence": 0.36,
-    "source_type": "Hacker News",
-    "source_url": "https://github.com/TonicAI/tvalmetrics",
-    "source_title": "Show HN: Tonic Validate Metrics – an open-source RAG evaluation metrics package",
-    "x": 139.47597520252285,
-    "y": -35.81134375173917
+    "x": 104.58473412398021,
+    "y": -30.708848695715847
    },
    {
     "id": "kc-35b4b618bf",
@@ -954,7 +1487,7 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1186/s40001-025-03124-y",
     "source_title": "Effect of semaglutide on arrhythmic, major cardiovascular, and renal outcomes in patients with overweight or obesity: a systematic review and meta-analysis",
-    "x": 133.0,
+    "x": 136.0,
     "y": 0.0
    },
    {
@@ -967,8 +1500,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1186/s40001-025-03124-y",
     "source_title": "Effect of semaglutide on arrhythmic, major cardiovascular, and renal outcomes in patients with overweight or obesity: a systematic review and meta-analysis",
-    "x": 127.09118316955671,
-    "y": 39.20243819665026
+    "x": 129.95790158691514,
+    "y": 40.08670371988297
    },
    {
     "id": "kc-654abd1633",
@@ -980,8 +1513,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1038/s44325-026-00146-1",
     "source_title": "Semaglutide cardiovascular outcomes align more closely with attained dose than achieved weight loss",
-    "x": 109.88975698402733,
-    "y": 74.92156772246173
+    "x": 112.3684733069753,
+    "y": 76.6115278966526
    },
    {
     "id": "kc-4191ecc111",
@@ -993,8 +1526,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1038/s44325-026-00146-1",
     "source_title": "Semaglutide cardiovascular outcomes align more closely with attained dose than achieved weight loss",
-    "x": 82.92414364721157,
-    "y": 103.98358716824796
+    "x": 84.79461305278777,
+    "y": 106.32908161565206
    },
    {
     "id": "kc-e21ae66411",
@@ -1006,8 +1539,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1056/nejmoa1607141",
     "source_title": "Semaglutide and Cardiovascular Outcomes in Patients with Type 2 Diabetes",
-    "x": 48.590356240730536,
-    "y": 123.80620856967917
+    "x": 49.68637931382972,
+    "y": 126.59882981561178
    },
    {
     "id": "kc-93230ec515",
@@ -1019,8 +1552,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1056/nejmoa1607141",
     "source_title": "Semaglutide and Cardiovascular Outcomes in Patients with Type 2 Diabetes",
-    "x": 9.939102446994443,
-    "y": 132.62810502509697
+    "x": 10.163292727753717,
+    "y": 135.6197164166405
    },
    {
     "id": "kc-5f6e6aebc3",
@@ -1032,8 +1565,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.ijcard.2025.133683",
     "source_title": "Effects of oral semaglutide on cardiovascular outcomes: A systematic review and meta-analysis",
-    "x": -29.595284216189807,
-    "y": 129.66541232018255
+    "x": -30.26284701805875,
+    "y": 132.59019605672802
    },
    {
     "id": "kc-63274234f3",
@@ -1045,8 +1578,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.ijcard.2025.133683",
     "source_title": "Effects of oral semaglutide on cardiovascular outcomes: A systematic review and meta-analysis",
-    "x": -66.49999999999997,
-    "y": 115.18137870333035
+    "x": -67.99999999999997,
+    "y": 117.77945491468367
    },
    {
     "id": "kc-c76b16142b",
@@ -1058,8 +1591,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1038/s41366-024-01646-9",
     "source_title": "Semaglutide effects on safety and cardiovascular outcomes in patients with overweight or obesity: a systematic review and meta-analysis",
-    "x": -97.4958989533669,
-    "y": 90.46297412353228
+    "x": -99.69505456885638,
+    "y": 92.50349233684503
    },
    {
     "id": "kc-ef573eb779",
@@ -1071,8 +1604,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.3389/fmed.2026.1764664",
     "source_title": "Tirzepatide vs. semaglutide for obesity, glycemic control, and cardiovascular outcomes: a narrative review of clinical trials",
-    "x": -119.82885943102173,
-    "y": 57.70653730263525
+    "x": -122.53176603472899,
+    "y": 59.00818851998792
    },
    {
     "id": "kc-54ee3cf62b",
@@ -1084,8 +1617,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.3389/fmed.2026.1764664",
     "source_title": "Tirzepatide vs. semaglutide for obesity, glycemic control, and cardiovascular outcomes: a narrative review of clinical trials",
-    "x": -131.5144998879421,
-    "y": 19.82262140143124
+    "x": -134.48099236661747,
+    "y": 20.26974819995976
    },
    {
     "id": "kc-9920f75156",
@@ -1097,8 +1630,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.54448/ijn25207",
     "source_title": "Investigation of clinical outcomes on the oral or injectable use of semaglutide and cardiovascular risks: a systematic review",
-    "x": -131.51449988794212,
-    "y": -19.822621401431146
+    "x": -134.4809923666175,
+    "y": -20.26974819995967
    },
    {
     "id": "kc-5d5dc8cda3",
@@ -1110,8 +1643,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.54448/ijn25207",
     "source_title": "Investigation of clinical outcomes on the oral or injectable use of semaglutide and cardiovascular risks: a systematic review",
-    "x": -119.82885943102174,
-    "y": -57.70653730263521
+    "x": -122.531766034729,
+    "y": -59.00818851998789
    },
    {
     "id": "kc-a6dd8a3bb3",
@@ -1123,8 +1656,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1111/dom.70145/v1/review2",
     "source_title": "Review for \"The impact of semaglutide on peri‐operative cardiovascular outcomes in diabetes\"",
-    "x": -97.49589895336689,
-    "y": -90.46297412353229
+    "x": -99.69505456885636,
+    "y": -92.50349233684504
    },
    {
     "id": "kc-11865523ca",
@@ -1136,8 +1669,8 @@
     "source_type": "Hacker News",
     "source_url": "https://diabetesjournals.org/care/article/47/8/1360/156810/Semaglutide-and-Cardiovascular-Outcomes-by",
     "source_title": "Semaglutide and Cardiovascular Outcomes in Obese but Non-Diabetic People",
-    "x": -66.50000000000006,
-    "y": -115.18137870333031
+    "x": -68.00000000000006,
+    "y": -117.77945491468361
    },
    {
     "id": "kc-0b01e6fa6f",
@@ -1149,8 +1682,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1056/nejmoa2307563",
     "source_title": "Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes",
-    "x": -29.59528421618984,
-    "y": -129.66541232018255
+    "x": -30.262847018058785,
+    "y": -132.59019605672802
    },
    {
     "id": "kc-023676a56e",
@@ -1162,8 +1695,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1056/nejmoa2307563",
     "source_title": "Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes",
-    "x": 9.93910244699444,
-    "y": -132.62810502509697
+    "x": 10.163292727753714,
+    "y": -135.6197164166405
    },
    {
     "id": "kc-1f096743d8",
@@ -1175,8 +1708,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.64898/2026.04.02.26350077",
     "source_title": "Semaglutide cardiovascular outcomes align more closely with attained dose than achieved weight loss",
-    "x": 48.590356240730586,
-    "y": -123.80620856967916
+    "x": 49.68637931382977,
+    "y": -126.59882981561177
    },
    {
     "id": "kc-1a0c073c27",
@@ -1188,8 +1721,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.64898/2026.04.02.26350077",
     "source_title": "Semaglutide cardiovascular outcomes align more closely with attained dose than achieved weight loss",
-    "x": 82.92414364721154,
-    "y": -103.98358716824798
+    "x": 84.79461305278774,
+    "y": -106.32908161565207
    },
    {
     "id": "kc-df61ada8a4",
@@ -1201,8 +1734,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.25934/pr00012016",
     "source_title": "Semaglutide Cardiovascular Outcomes Trial in Patients With Type 2 Diabetes",
-    "x": 109.88975698402726,
-    "y": -74.92156772246182
+    "x": 112.36847330697525,
+    "y": -76.61152789665269
    },
    {
     "id": "kc-8093870e28",
@@ -1214,333 +1747,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.25934/pr00012016",
     "source_title": "Semaglutide Cardiovascular Outcomes Trial in Patients With Type 2 Diabetes",
-    "x": 127.0911831695567,
-    "y": -39.20243819665033
-   },
-   {
-    "id": "kc-7fdb771a2e",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "Catastrophic forgetting undermines the reliability of large language models (LLMs) by degr",
-    "claim": "Catastrophic forgetting undermines the reliability of large language models (LLMs) by degrading acquired knowledge, reasoning capabilities, and linguistic competence during sequential adaptation.",
-    "status": "active",
-    "confidence": 0.577,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.32604/cmes.2026.092192",
-    "source_title": "Catastrophic Forgetting in Large Language Models: From Mechanistic Understanding to Robust Continual Learning—A Systematic Review",
-    "x": 115.0,
-    "y": 0.0
-   },
-   {
-    "id": "kc-a38f76eb40",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "This PRISMA-guided systematic review investigates the mechanisms of catastrophic forgettin",
-    "claim": "This PRISMA-guided systematic review investigates the mechanisms of catastrophic forgetting, evaluates mitigation strategies and their generalizability, and identifies methodological limitations and future research priorities.",
-    "status": "active",
-    "confidence": 0.577,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.32604/cmes.2026.092192",
-    "source_title": "Catastrophic Forgetting in Large Language Models: From Mechanistic Understanding to Robust Continual Learning—A Systematic Review",
-    "x": 111.38706352979257,
-    "y": 28.599337023958302
-   },
-   {
-    "id": "kc-0db0ece73e",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "We study the relationship between catastrophic forgetting and properties of task sequences",
-    "claim": "We study the relationship between catastrophic forgetting and properties of task sequences.",
-    "status": "active",
-    "confidence": 0.636,
-    "source_type": "arXiv",
-    "source_url": "https://doi.org/10.48550/arxiv.1908.01091",
-    "source_title": "Toward Understanding Catastrophic Forgetting in Continual Learning",
-    "x": 100.77526820504431,
-    "y": 55.401672521697265
-   },
-   {
-    "id": "kc-0eebf18563",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "In particular, given a sequence of tasks, we would like to understand which properties of ",
-    "claim": "In particular, given a sequence of tasks, we would like to understand which properties of this sequence influence the error rates of continual learning algorithms trained on the sequence.",
-    "status": "active",
-    "confidence": 0.636,
-    "source_type": "arXiv",
-    "source_url": "https://doi.org/10.48550/arxiv.1908.01091",
-    "source_title": "Toward Understanding Catastrophic Forgetting in Continual Learning",
-    "x": 83.83139215346233,
-    "y": 78.72291718179919
-   },
-   {
-    "id": "kc-94c6c34b80",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "This dissertation contributes to a deeper understanding of why catastrophic forgetting occ",
-    "claim": "This dissertation contributes to a deeper understanding of why catastrophic forgetting occurs and investigates the mechanisms that enable learning models to maintain stability while acquiring new knowledge over time.",
-    "status": "active",
-    "confidence": 0.64,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.17918/00011156",
-    "source_title": "Memory that lasts",
-    "x": 61.620081422584605,
-    "y": 97.09771143273173
-   },
-   {
-    "id": "kc-9a86f26ee5",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "Catastrophic forgetting, the tendency of learning systems to lose previously acquired know",
-    "claim": "Catastrophic forgetting, the tendency of learning systems to lose previously acquired knowledge when trained on new information, remains one of the most fundamental challenges in continual learning.",
-    "status": "active",
-    "confidence": 0.686,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.17918/00011156",
-    "source_title": "Memory that lasts",
-    "x": 35.53695435311896,
-    "y": 109.37149937394265
-   },
-   {
-    "id": "kc-5f2b708f6f",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "Continual learning is a fundamental challenge in artificial intelligence (AI) that aims to",
-    "claim": "Continual learning is a fundamental challenge in artificial intelligence (AI) that aims to enable models to learn from a continuous stream of data while retaining previously acquired knowledge.",
-    "status": "active",
-    "confidence": 0.577,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.36227/techrxiv.173886426.63028528/v1",
-    "source_title": "Continual Learning: Overcoming Catastrophic Forgetting for Adaptive AI Systems",
-    "x": 7.220909745871055,
-    "y": 114.77307376925123
-   },
-   {
-    "id": "kc-e65cebd138",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "Unlike traditional machine learning, which operates in static environments, continual lear",
-    "claim": "Unlike traditional machine learning, which operates in static environments, continual learning requires algorithms to adapt incrementally to new tasks and evolving data distributions without catastrophic forgetting.",
-    "status": "active",
-    "confidence": 0.686,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.36227/techrxiv.173886426.63028528/v1",
-    "source_title": "Continual Learning: Overcoming Catastrophic Forgetting for Adaptive AI Systems",
-    "x": -21.54885117735833,
-    "y": 112.9630338337992
-   },
-   {
-    "id": "kc-7cfd4be640",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "Continual lifelong learning in neural systems",
-    "claim": "Continual lifelong learning in neural systems",
-    "status": "active",
-    "confidence": 0.577,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.33612/diss.625549871",
-    "source_title": "Continual lifelong learning in neural systems",
-    "x": -48.96461852998336,
-    "y": 104.05511103359224
-   },
-   {
-    "id": "kc-aa780fc43f",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "This ability, referred to as lifelong learning, is mediated by a rich set of neurocognitiv",
-    "claim": "This ability, referred to as lifelong learning, is mediated by a rich set of neurocognitive mechanisms that together contribute to the development and specialization of our sensorimotor skills as well as to long-term memory consolidation and retrieval.",
-    "status": "active",
-    "confidence": 0.515,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.1016/j.neunet.2019.01.012",
-    "source_title": "Continual lifelong learning with neural networks: A review",
-    "x": -73.30375882109932,
-    "y": 88.60902291921576
-   },
-   {
-    "id": "kc-d08c3713b2",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "However, lifelong learning remains a long-standing challenge for machine learning and neur",
-    "claim": "However, lifelong learning remains a long-standing challenge for machine learning and neural network models since the continual acquisition of incrementally available information from non-stationary data distributions generally leads to catastrophic forgetting or interference.",
-    "status": "active",
-    "confidence": 0.686,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.1016/j.neunet.2019.01.012",
-    "source_title": "Continual lifelong learning with neural networks: A review",
-    "x": -93.03695435311894,
-    "y": 67.59530401363442
-   },
-   {
-    "id": "kc-3af64b1f05",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "Continual learning enables models to train incrementally from an ongoing stream of data by",
-    "claim": "Continual learning enables models to train incrementally from an ongoing stream of data by learning new data as it comes while saving old experiences, which eliminates the need to collect new data with old data to be retrained together from scratch, saving time, resources, and effort.",
-    "status": "active",
-    "confidence": 0.577,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.14569/ijacsa.2025.0160414",
-    "source_title": "Mitigating Catastrophic Forgetting in Continual Learning Using the Gradient-Based Approach: A Literature Review",
-    "x": -106.92429587714891,
-    "y": 42.334323558737985
-   },
-   {
-    "id": "kc-8736732c7d",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "Continual learning, also referred to as lifelong learning, has emerged as a significant ad",
-    "claim": "Continual learning, also referred to as lifelong learning, has emerged as a significant advancement for model adaptation and generalization in deep learning with the capability to train models sequentially from a continuous stream of data across multiple tasks while retaining previously acquired knowledge.",
-    "status": "active",
-    "confidence": 0.577,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.14569/ijacsa.2025.0160414",
-    "source_title": "Mitigating Catastrophic Forgetting in Continual Learning Using the Gradient-Based Approach: A Literature Review",
-    "x": -114.09319065116495,
-    "y": 14.41332185989502
-   },
-   {
-    "id": "kc-456575c107",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "I&#x27;ve been thinking about why LLM training is so expensive and why continuous learning",
-    "claim": "I&#x27;ve been thinking about why LLM training is so expensive and why continuous learning remains unsolved.",
-    "status": "active",
-    "confidence": 0.409,
-    "source_type": "Hacker News",
-    "source_url": "https://news.ycombinator.com/item?id=47552974",
-    "source_title": "Using Catastrophic Forgetting as a Knowledge Topology Probe",
-    "x": -114.09319065116496,
-    "y": -14.413321859894992
-   },
-   {
-    "id": "kc-a774b7c48c",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "Catastrophic forgetting — when fine-tuning a model on new knowledge destroys old knowledge",
-    "claim": "Catastrophic forgetting — when fine-tuning a model on new knowledge destroys old knowledge — is universally treated as a problem to minimize.",
-    "status": "active",
-    "confidence": 0.459,
-    "source_type": "Hacker News",
-    "source_url": "https://news.ycombinator.com/item?id=47552974",
-    "source_title": "Using Catastrophic Forgetting as a Knowledge Topology Probe",
-    "x": -106.92429587714892,
-    "y": -42.334323558737964
-   },
-   {
-    "id": "kc-7f2cf8b5b7",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "It trains on a single stream at batch 1, with the attention&#x2F;embedding trunk learning ",
-    "claim": "It trains on a single stream at batch 1, with the attention&#x2F;embedding trunk learning rate",
-    "status": "active",
-    "confidence": 0.409,
-    "source_type": "Hacker News",
-    "source_url": "https://news.ycombinator.com/item?id=50219762",
-    "source_title": "Show HN: Benchmarks of continual learning model trained for a month on a laptop",
-    "x": -93.036954353119,
-    "y": -67.59530401363436
-   },
-   {
-    "id": "kc-7ca3ec5314",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "A month ago, I shared mini-AGI, an experiment in training a byte-level, continually learni",
-    "claim": "A month ago, I shared mini-AGI, an experiment in training a byte-level, continually learning language model from scratch on a single 8 GB laptop GPU (an RTX 3070).",
-    "status": "active",
-    "confidence": 0.409,
-    "source_type": "Hacker News",
-    "source_url": "https://news.ycombinator.com/item?id=50219762",
-    "source_title": "Show HN: Benchmarks of continual learning model trained for a month on a laptop",
-    "x": -73.3037588210993,
-    "y": -88.60902291921578
-   },
-   {
-    "id": "kc-04d83d7bb3",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "Many people think that we won&#x27;t reach AGI or even ASI if LLM&#x27;s don&#x27;t have s",
-    "claim": "Many people think that we won&#x27;t reach AGI or even ASI if LLM&#x27;s don&#x27;t have something called &quot;continual learning&quot;.",
-    "status": "active",
-    "confidence": 0.459,
-    "source_type": "Hacker News",
-    "source_url": "https://news.ycombinator.com/item?id=47259384",
-    "source_title": "We don't need continual learning for AGI. What top labs are currently doing",
-    "x": -48.9646185299833,
-    "y": -104.05511103359228
-   },
-   {
-    "id": "kc-1b3a360fa1",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "Basically, continual learning is the ability for an AI to learn on the job, update its neu",
-    "claim": "Basically, continual learning is the ability for an AI to learn on the job, update its neural weights in real-time, and get smarter without forgetting everything else (catastrophic forgetting).",
-    "status": "active",
-    "confidence": 0.546,
-    "source_type": "Hacker News",
-    "source_url": "https://news.ycombinator.com/item?id=47259384",
-    "source_title": "We don't need continual learning for AGI. What top labs are currently doing",
-    "x": -21.548851177358333,
-    "y": -112.9630338337992
-   },
-   {
-    "id": "kc-f03c909328",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "A Pipeline for Continual Learning Without Catastrophic Forgetting in LLMs",
-    "claim": "A Pipeline for Continual Learning Without Catastrophic Forgetting in LLMs",
-    "status": "active",
-    "confidence": 0.757,
-    "source_type": "arXiv",
-    "source_url": "https://arxiv.org/abs/2509.10518",
-    "source_title": "A Pipeline for Continual Learning Without Catastrophic Forgetting in LLMs",
-    "x": 7.2209097458709754,
-    "y": -114.77307376925123
-   },
-   {
-    "id": "kc-2192758123",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "This paper presents a conceptually simple yet general and effective framework for handling",
-    "claim": "This paper presents a conceptually simple yet general and effective framework for handling catastrophic forgetting in continual learning with DNNs.",
-    "status": "active",
-    "confidence": 0.757,
-    "source_type": "arXiv",
-    "source_url": "https://doi.org/10.48550/arxiv.1904.00310",
-    "source_title": "Learn to Grow: A Continual Structure Learning Framework for Overcoming Catastrophic Forgetting",
-    "x": 35.53695435311893,
-    "y": -109.37149937394267
-   },
-   {
-    "id": "kc-fe79cc687a",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "Addressing catastrophic forgetting is one of the key challenges in continual learning wher",
-    "claim": "Addressing catastrophic forgetting is one of the key challenges in continual learning where machine learning systems are trained with sequential or streaming tasks.",
-    "status": "active",
-    "confidence": 0.757,
-    "source_type": "arXiv",
-    "source_url": "https://doi.org/10.48550/arxiv.1904.00310",
-    "source_title": "Learn to Grow: A Continual Structure Learning Framework for Overcoming Catastrophic Forgetting",
-    "x": 61.620081422584626,
-    "y": -97.09771143273171
-   },
-   {
-    "id": "kc-5587a179f6",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "Continual learning and catastrophic forgetting",
-    "claim": "Continual learning and catastrophic forgetting",
-    "status": "disputed",
-    "confidence": 0.686,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.1016/b978-0-443-15754-7.00073-0",
-    "source_title": "Continual learning and catastrophic forgetting",
-    "x": 83.83139215346229,
-    "y": -78.72291718179923
-   },
-   {
-    "id": "kc-a18e455b10",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "Continual learning is known for suffering from catastrophic forgetting, a phenomenon where",
-    "claim": "Continual learning is known for suffering from catastrophic forgetting, a phenomenon where earlier learned concepts are forgotten at the expense of more recent samples.",
-    "status": "active",
-    "confidence": 0.757,
-    "source_type": "arXiv",
-    "source_url": "https://openalex.org/W3123422770",
-    "source_title": "Does Continual Learning = Catastrophic Forgetting?",
-    "x": 100.77526820504426,
-    "y": -55.40167252169735
-   },
-   {
-    "id": "kc-515fe243a5",
-    "topic": "continual learning catastrophic forgetting",
-    "label": "In this work, we challenge the assumption that continual learning is inevitably associated",
-    "claim": "In this work, we challenge the assumption that continual learning is inevitably associated with catastrophic forgetting by presenting a set of tasks that surprisingly do not suffer from catastrophic forgetting when learned continually.",
-    "status": "active",
-    "confidence": 0.757,
-    "source_type": "arXiv",
-    "source_url": "https://openalex.org/W3123422770",
-    "source_title": "Does Continual Learning = Catastrophic Forgetting?",
-    "x": 111.38706352979256,
-    "y": -28.599337023958366
+    "x": 129.9579015869151,
+    "y": -40.08670371988304
    },
    {
     "id": "kc-fe20d1a422",
@@ -1552,7 +1760,7 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.55248/gengpi.5.1224.3512",
     "source_title": "Federated Learning and Data Privacy: A Review of Challenges and Opportunities",
-    "x": 103.0,
+    "x": 112.0,
     "y": 0.0
    },
    {
@@ -1565,8 +1773,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.55248/gengpi.5.1224.3512",
     "source_title": "Federated Learning and Data Privacy: A Review of Challenges and Opportunities",
-    "x": 100.59191723813892,
-    "y": 22.14195534173548
+    "x": 109.38150223952971,
+    "y": 24.076689303634694
    },
    {
     "id": "kc-f6e4bc3035",
@@ -1578,8 +1786,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.compag.2025.110048",
     "source_title": "Agricultural data privacy and federated learning: A review of challenges and opportunities",
-    "x": 93.48026822610858,
-    "y": 43.24857746070725
+    "x": 101.64844700314718,
+    "y": 47.027579374749635
    },
    {
     "id": "kc-8bf274923f",
@@ -1591,8 +1799,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.compag.2025.110048",
     "source_title": "Agricultural data privacy and federated learning: A review of challenges and opportunities",
-    "x": 81.9975857676813,
-    "y": 62.33294416495782
+    "x": 89.1624233590321,
+    "y": 67.77951210170171
    },
    {
     "id": "kc-968f633535",
@@ -1604,8 +1812,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1145/3460427",
     "source_title": "A Comprehensive Survey of Privacy-preserving Federated Learning: A Taxonomy, Review, and Future Directions",
-    "x": 66.68078733252825,
-    "y": 78.50269167814656
+    "x": 72.5072638955647,
+    "y": 85.36215017429528
    },
    {
     "id": "kc-be6426dc12",
@@ -1617,8 +1825,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1145/3460427",
     "source_title": "A Comprehensive Survey of Privacy-preserving Federated Learning: A Taxonomy, Review, and Future Directions",
-    "x": 48.24606939207838,
-    "y": 91.00174057794037
+    "x": 52.4617453583765,
+    "y": 98.95334897795456
    },
    {
     "id": "kc-d26826bbb1",
@@ -1630,8 +1838,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1007/978-3-030-63076-8",
     "source_title": "Federated Learning: Privacy and Incentive",
-    "x": 27.555418868509737,
-    "y": 99.24564922947997
+    "x": 29.963173915272726,
+    "y": 107.91759916215298
    },
    {
     "id": "kc-8189befcad",
@@ -1643,8 +1851,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=49901420",
     "source_title": "Ask HN: How do you maintain depth of understanding and velocity when using AI?",
-    "x": 5.576307584298013,
-    "y": 102.84894162666575
+    "x": 6.063557761566773,
+    "y": 111.83574235132586
    },
    {
     "id": "kc-228efdc52c",
@@ -1656,8 +1864,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=49901420",
     "source_title": "Ask HN: How do you maintain depth of understanding and velocity when using AI?",
-    "x": -16.663545644934768,
-    "y": 101.64313182177719
+    "x": -18.11958361390965,
+    "y": 110.52457052465093
    },
    {
     "id": "kc-7251119468",
@@ -1669,8 +1877,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.21203/rs.3.rs-4846662/v1",
     "source_title": "SPM-FL: A Federated Learning Privacy Protection Mechanism Based on Local Differential Privacy",
-    "x": -38.12423000001117,
-    "y": 95.68460214112953
+    "x": -41.455473398070396,
+    "y": 104.04539261948065
    },
    {
     "id": "kc-70d197cbbf",
@@ -1682,8 +1890,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.21203/rs.3.rs-4846662/v1",
     "source_title": "SPM-FL: A Federated Learning Privacy Protection Mechanism Based on Local Differential Privacy",
-    "x": -57.802267732325376,
-    "y": 85.25196681015973
+    "x": -62.85295132058681,
+    "y": 92.70116779357174
    },
    {
     "id": "kc-728f7b88a1",
@@ -1695,8 +1903,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1002/itl2.499/v1/review1",
     "source_title": "Review for \"Protecting health monitoring privacy in fitness training: A federated learning framework based on personalized differential privacy\"",
-    "x": -74.77753566808245,
-    "y": 70.83304426190263
+    "x": -81.31149509539063,
+    "y": 77.02233939158344
    },
    {
     "id": "kc-2313ab1977",
@@ -1708,8 +1916,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.21203/rs.3.rs-3525508/v1",
     "source_title": "Privacy-Friendly IoT: Does federated learning guarantee privacy?",
-    "x": -88.25628914526169,
-    "y": 53.10204728923323
+    "x": -95.96800373077,
+    "y": 57.742032003826424
    },
    {
     "id": "kc-300348fa02",
@@ -1721,8 +1929,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.21203/rs.3.rs-3525508/v1",
     "source_title": "Privacy-Friendly IoT: Does federated learning guarantee privacy?",
-    "x": -97.60827663182866,
-    "y": 32.888057604005915
+    "x": -106.13715517247388,
+    "y": 35.761771375229735
    },
    {
     "id": "kc-84d0aa9125",
@@ -1734,8 +1942,8 @@
     "source_type": "Hacker News",
     "source_url": "https://github.com/nerv-bit/nerv",
     "source_title": "Show HN: A private, PQ-secure, infinitely scalable blockchain[fully open-source]",
-    "x": -102.39620958689903,
-    "y": 11.136258897666018
+    "x": -111.34345120128827,
+    "y": 12.109330063481496
    },
    {
     "id": "kc-a70993930a",
@@ -1747,8 +1955,8 @@
     "source_type": "Hacker News",
     "source_url": "https://github.com/nerv-bit/nerv",
     "source_title": "Show HN: A private, PQ-secure, infinitely scalable blockchain[fully open-source]",
-    "x": -102.39620958689905,
-    "y": -11.136258897665948
+    "x": -111.34345120128829,
+    "y": -12.10933006348142
    },
    {
     "id": "kc-95fe2281b4",
@@ -1760,8 +1968,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.55248/gengpi.5.1224.3512",
     "source_title": "Federated Learning and Data Privacy: A Review of Challenges and Opportunities",
-    "x": -97.60827663182866,
-    "y": -32.88805760400594
+    "x": -106.13715517247388,
+    "y": -35.761771375229756
    },
    {
     "id": "kc-cc3ffcdcd9",
@@ -1773,8 +1981,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.3390/ijerph20156539",
     "source_title": "A Review of Privacy Enhancement Methods for Federated Learning in Healthcare Systems",
-    "x": -88.25628914526169,
-    "y": -53.10204728923325
+    "x": -95.96800373077,
+    "y": -57.742032003826445
    },
    {
     "id": "kc-228bc3c9ad",
@@ -1786,8 +1994,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.3390/ijerph20156539",
     "source_title": "A Review of Privacy Enhancement Methods for Federated Learning in Healthcare Systems",
-    "x": -74.77753566808249,
-    "y": -70.83304426190259
+    "x": -81.31149509539068,
+    "y": -77.02233939158339
    },
    {
     "id": "kc-76df6489fb",
@@ -1799,8 +2007,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.compag.2025.110048",
     "source_title": "Agricultural data privacy and federated learning: A review of challenges and opportunities",
-    "x": -57.8022677323254,
-    "y": -85.25196681015971
+    "x": -62.85295132058684,
+    "y": -92.70116779357173
    },
    {
     "id": "kc-fb8a0ac8fc",
@@ -1812,8 +2020,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.compag.2025.110048",
     "source_title": "Agricultural data privacy and federated learning: A review of challenges and opportunities",
-    "x": -38.12423000001119,
-    "y": -95.68460214112952
+    "x": -41.45547339807042,
+    "y": -104.04539261948064
    },
    {
     "id": "kc-c4c7116d74",
@@ -1825,8 +2033,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1007/978-3-030-70604-3_2",
     "source_title": "A Review of Privacy-Preserving Federated Learning for the Internet-of-Things",
-    "x": -16.66354564493477,
-    "y": -101.64313182177719
+    "x": -18.119583613909654,
+    "y": -110.52457052465093
    },
    {
     "id": "kc-f30842db71",
@@ -1838,8 +2046,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1007/978-981-19-8692-5_5",
     "source_title": "Differential Privacy in Federated Learning",
-    "x": 5.57630758429792,
-    "y": -102.84894162666576
+    "x": 6.0635577615666705,
+    "y": -111.83574235132588
    },
    {
     "id": "kc-bed8d40d59",
@@ -1851,8 +2059,8 @@
     "source_type": "Hacker News",
     "source_url": "https://github.com/poga/awesome-federated-learning",
     "source_title": "Resources list for federated learning and privacy in machine learning",
-    "x": 27.55541886850967,
-    "y": -99.24564922947998
+    "x": 29.963173915272648,
+    "y": -107.917599162153
    },
    {
     "id": "kc-edd1a9ec45",
@@ -1864,8 +2072,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/b978-0-443-36322-1.00029-8",
     "source_title": "Federated learning, privacy and accuracy",
-    "x": 48.246069392078404,
-    "y": -91.00174057794035
+    "x": 52.46174535837652,
+    "y": -98.95334897795456
    },
    {
     "id": "kc-41e3ee5c61",
@@ -1877,8 +2085,8 @@
     "source_type": "arXiv",
     "source_url": "https://doi.org/10.48550/arxiv.2511.02785",
     "source_title": "Enhancing Federated Learning Privacy with QUBO",
-    "x": 66.68078733252827,
-    "y": -78.50269167814653
+    "x": 72.50726389556473,
+    "y": -85.36215017429527
    },
    {
     "id": "kc-5d861a1414",
@@ -1890,8 +2098,8 @@
     "source_type": "arXiv",
     "source_url": "https://doi.org/10.48550/arxiv.2511.02785",
     "source_title": "Enhancing Federated Learning Privacy with QUBO",
-    "x": 81.99758576768133,
-    "y": -62.33294416495779
+    "x": 89.16242335903212,
+    "y": -67.77951210170167
    },
    {
     "id": "kc-db18afb75c",
@@ -1903,8 +2111,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.cose.2024.103715",
     "source_title": "Efficient federated learning privacy preservation method with heterogeneous differential privacy",
-    "x": 93.48026822610856,
-    "y": -43.24857746070729
+    "x": 101.64844700314717,
+    "y": -47.02757937474967
    },
    {
     "id": "kc-f1c59b59fd",
@@ -1916,216 +2124,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1007/s10115-024-02285-2",
     "source_title": "Trustworthy federated learning: privacy, security, and beyond",
-    "x": 100.59191723813892,
-    "y": -22.14195534173551
-   },
-   {
-    "id": "kc-d0c035a3e6",
-    "topic": "LLM agent reliability evaluation",
-    "label": "An agent is defined by its capacity to close the perception-action loop: perceiving enviro",
-    "claim": "An agent is defined by its capacity to close the perception-action loop: perceiving environments, reasoning about underspecified goals, and executing actions via external tools.",
-    "status": "active",
-    "confidence": 0.515,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.36227/techrxiv.177222530.04005985/v1",
-    "source_title": "The Evaluation Challenge of Agency: Reliability, Contamination, and Evolution in LLM Agents",
-    "x": 127.0,
-    "y": 0.0
-   },
-   {
-    "id": "kc-2e03e1d7e1",
-    "topic": "LLM agent reliability evaluation",
-    "label": "This paper provides an analysis of the state-of-the-art in LLM agent evaluation.",
-    "claim": "This paper provides an analysis of the state-of-the-art in LLM agent evaluation.",
-    "status": "active",
-    "confidence": 0.64,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.36227/techrxiv.177222530.04005985/v1",
-    "source_title": "The Evaluation Challenge of Agency: Reliability, Contamination, and Evolution in LLM Agents",
-    "x": 117.33270062893341,
-    "y": 48.6007959103664
-   },
-   {
-    "id": "kc-77196a8a40",
-    "topic": "LLM agent reliability evaluation",
-    "label": "Adapted ROBINS-I + disclosure schema + thematic synthesis.",
-    "claim": "Adapted ROBINS-I + disclosure schema + thematic synthesis.",
-    "status": "active",
-    "confidence": 0.452,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.17605/osf.io/r6cnq",
-    "source_title": "Reliability and Risk-of-Bias in the Evaluation of LLM-based Agents: A Systematic Literature Review",
-    "x": 89.80256121069154,
-    "y": 89.80256121069152
-   },
-   {
-    "id": "kc-bd43087c3a",
-    "topic": "LLM agent reliability evaluation",
-    "label": "Systematic literature review (PRISMA 2020) on the reliability and evaluation of LLM-based ",
-    "claim": "Systematic literature review (PRISMA 2020) on the reliability and evaluation of LLM-based agents.",
-    "status": "active",
-    "confidence": 0.577,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.17605/osf.io/r6cnq",
-    "source_title": "Reliability and Risk-of-Bias in the Evaluation of LLM-based Agents: A Systematic Literature Review",
-    "x": 48.60079591036641,
-    "y": 117.33270062893341
-   },
-   {
-    "id": "kc-51e9ee9008",
-    "topic": "LLM agent reliability evaluation",
-    "label": "Prevailing evaluation approaches, which measure only end-to-end task success, offer limite",
-    "claim": "Prevailing evaluation approaches, which measure only end-to-end task success, offer limited insight into how these failures arise or how effectively agents recover from them.",
-    "status": "active",
-    "confidence": 0.568,
-    "source_type": "arXiv",
-    "source_url": "https://doi.org/10.48550/arxiv.2602.19843",
-    "source_title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
-    "x": 7.776507174585693e-15,
-    "y": 127.0
-   },
-   {
-    "id": "kc-167019cb8a",
-    "topic": "LLM agent reliability evaluation",
-    "label": "To bridge this gap, we propose MAS-FIRE, a systematic framework for fault injection and re",
-    "claim": "To bridge this gap, we propose MAS-FIRE, a systematic framework for fault injection and reliability evaluation of MAS.",
-    "status": "active",
-    "confidence": 0.636,
-    "source_type": "arXiv",
-    "source_url": "https://doi.org/10.48550/arxiv.2602.19843",
-    "source_title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
-    "x": -48.600795910366394,
-    "y": 117.33270062893341
-   },
-   {
-    "id": "kc-59e9f2a942",
-    "topic": "LLM agent reliability evaluation",
-    "label": "Existing benchmarks for tool-using LLM agents primarily report single-run success rates an",
-    "claim": "Existing benchmarks for tool-using LLM agents primarily report single-run success rates and miss reliability properties required in production.",
-    "status": "active",
-    "confidence": 0.636,
-    "source_type": "arXiv",
-    "source_url": "https://doi.org/10.48550/arxiv.2601.06112",
-    "source_title": "ReliabilityBench: Evaluating LLM Agent Reliability Under Production-Like Stress Conditions",
-    "x": -89.80256121069152,
-    "y": 89.80256121069154
-   },
-   {
-    "id": "kc-63b34d8ffc",
-    "topic": "LLM agent reliability evaluation",
-    "label": "We introduce \\textbf{ReliabilityBench}, a benchmark for evaluating agent reliability acros",
-    "claim": "We introduce \\textbf{ReliabilityBench}, a benchmark for evaluating agent reliability across three dimensions: (i) consistency under repeated execution using $\\mathrm{pass}^k$, (ii) robustness to semantically equivalent task perturbations at intensity $ε$, and (iii) fault tolerance under controlled tool/API failures at intensity $λ$.",
-    "status": "active",
-    "confidence": 0.636,
-    "source_type": "arXiv",
-    "source_url": "https://doi.org/10.48550/arxiv.2601.06112",
-    "source_title": "ReliabilityBench: Evaluating LLM Agent Reliability Under Production-Like Stress Conditions",
-    "x": -117.33270062893341,
-    "y": 48.600795910366415
-   },
-   {
-    "id": "kc-fbc4804534",
-    "topic": "LLM agent reliability evaluation",
-    "label": "This paper presents a structured narrative review and conceptual synthesis of reliability ",
-    "claim": "This paper presents a structured narrative review and conceptual synthesis of reliability evaluation for LLMbased agents.",
-    "status": "active",
-    "confidence": 0.577,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.5281/zenodo.23283517",
-    "source_title": "Evaluating Reliability of LLM-Based Agentic AI Systems: A Failure Taxonomy and the Agent Reliability Assurance Framework",
-    "x": -127.0,
-    "y": 1.5553014349171386e-14
-   },
-   {
-    "id": "kc-4472afd11a",
-    "topic": "LLM agent reliability evaluation",
-    "label": "It organises representative benchmarks by environment, task horizon, interaction type and ",
-    "claim": "It organises representative benchmarks by environment, task horizon, interaction type and reliability signal; synthesises recurring failures into six families—planning and reasoning, grounding and perception, tool use, memory and context, multi-agent coordination, and safety and security; and proposes the Agent Reliability Assurance Framework (ARAF).",
-    "status": "active",
-    "confidence": 0.577,
-    "source_type": "Crossref",
-    "source_url": "https://doi.org/10.5281/zenodo.23283517",
-    "source_title": "Evaluating Reliability of LLM-Based Agentic AI Systems: A Failure Taxonomy and the Agent Reliability Assurance Framework",
-    "x": -117.33270062893342,
-    "y": -48.60079591036639
-   },
-   {
-    "id": "kc-cb51e9552c",
-    "topic": "LLM agent reliability evaluation",
-    "label": "Production LLM agents are evaluated repeatedly as they evolve, but full agent benchmarks a",
-    "claim": "Production LLM agents are evaluated repeatedly as they evolve, but full agent benchmarks are costly to rerun.",
-    "status": "active",
-    "confidence": 0.636,
-    "source_type": "arXiv",
-    "source_url": "http://arxiv.org/abs/2609.21267v1",
-    "source_title": "Efficient Benchmarking in Production: A Study of an Evolving LLM Agent",
-    "x": -89.80256121069155,
-    "y": -89.80256121069152
-   },
-   {
-    "id": "kc-da1c5343ff",
-    "topic": "LLM agent reliability evaluation",
-    "label": "We study efficient recurring evaluation for a production analytics agent serving tens of t",
-    "claim": "We study efficient recurring evaluation for a production analytics agent serving tens of thousands of monthly active users and report first-hand deployment experience.",
-    "status": "active",
-    "confidence": 0.636,
-    "source_type": "arXiv",
-    "source_url": "http://arxiv.org/abs/2609.21267v1",
-    "source_title": "Efficient Benchmarking in Production: A Study of an Evolving LLM Agent",
-    "x": -48.60079591036647,
-    "y": -117.33270062893338
-   },
-   {
-    "id": "kc-177bd76775",
-    "topic": "LLM agent reliability evaluation",
-    "label": "We investigate LLM-as-a-Judge evaluation by comparing human judgments with GPT-4.1 and GPT",
-    "claim": "We investigate LLM-as-a-Judge evaluation by comparing human judgments with GPT-4.1 and GPT-5 on telecom and retail voice-agent conversations, across conversational quality and safety dimensions.",
-    "status": "active",
-    "confidence": 0.568,
-    "source_type": "arXiv",
-    "source_url": "http://arxiv.org/abs/2608.24314v2",
-    "source_title": "Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight",
-    "x": -2.3329521523757077e-14,
-    "y": -127.0
-   },
-   {
-    "id": "kc-6cf9180e84",
-    "topic": "LLM agent reliability evaluation",
-    "label": "The same interac- tions are scored under three evaluation configurations, p0, p1, and p2, ",
-    "claim": "The same interac- tions are scored under three evaluation configurations, p0, p1, and p2, to test whether automated judgments are sensitive to the evaluation setup and whether observed patterns generalize across configurations and judge models.",
-    "status": "active",
-    "confidence": 0.568,
-    "source_type": "arXiv",
-    "source_url": "http://arxiv.org/abs/2608.24314v2",
-    "source_title": "Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight",
-    "x": 48.60079591036643,
-    "y": -117.3327006289334
-   },
-   {
-    "id": "kc-d088138d8d",
-    "topic": "LLM agent reliability evaluation",
-    "label": "Still, estimating such a rare failure probability with tight confidence bounds requires pr",
-    "claim": "Still, estimating such a rare failure probability with tight confidence bounds requires prohibitively large LLM inference sizes, making standard Monte Carlo evaluation infeasible under limited compute budgets.",
-    "status": "active",
-    "confidence": 0.636,
-    "source_type": "arXiv",
-    "source_url": "http://arxiv.org/abs/2605.11209v1",
-    "source_title": "Measuring Five-Nines Reliability: Sample-Efficient LLM Evaluation in Saturated Benchmarks",
-    "x": 89.80256121069151,
-    "y": -89.80256121069155
-   },
-   {
-    "id": "kc-2a986f3602",
-    "topic": "LLM agent reliability evaluation",
-    "label": "While existing benchmarks demonstrate the near-perfect performance of large language model",
-    "claim": "While existing benchmarks demonstrate the near-perfect performance of large language models (LLMs) on various tasks, this apparent saturation often obscures the need for rigorous evaluation of their reliability.",
-    "status": "active",
-    "confidence": 0.636,
-    "source_type": "arXiv",
-    "source_url": "http://arxiv.org/abs/2605.11209v1",
-    "source_title": "Measuring Five-Nines Reliability: Sample-Efficient LLM Evaluation in Saturated Benchmarks",
-    "x": 117.33270062893338,
-    "y": -48.60079591036648
+    "x": 109.38150223952971,
+    "y": -24.07668930363473
    },
    {
     "id": "kc-a5353d9d12",
@@ -2137,7 +2137,7 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.68159/e795301159",
     "source_title": "Graph Neural Networks for Materials Property Prediction: A Decadal Review of Advances and Limits",
-    "x": 112.0,
+    "x": 135.0,
     "y": 0.0
    },
    {
@@ -2150,8 +2150,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.68159/e795301159",
     "source_title": "Graph Neural Networks for Materials Property Prediction: A Decadal Review of Advances and Limits",
-    "x": 103.47450764126411,
-    "y": 42.86054442489006
+    "x": 124.72373688902371,
+    "y": 51.66226336928712
    },
    {
     "id": "kc-90a600bf18",
@@ -2163,8 +2163,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1002/eng2.12854/v2/review1",
     "source_title": "Review for \"Preserving node similarity adversarial learning graph representation with graph neural network\"",
-    "x": 79.19595949289332,
-    "y": 79.19595949289331
+    "x": 95.45941546018392,
+    "y": 95.4594154601839
    },
    {
     "id": "kc-58d0feb9bb",
@@ -2176,8 +2176,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.68159/e795301159",
     "source_title": "Graph Neural Networks for Materials Property Prediction: A Decadal Review of Advances and Limits",
-    "x": 42.860544424890065,
-    "y": 103.47450764126411
+    "x": 51.662263369287125,
+    "y": 124.72373688902371
    },
    {
     "id": "kc-cfb830afc0",
@@ -2189,8 +2189,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.20517/jmi.2025.42",
     "source_title": "Advances in graph neural networks for alloy design and properties predictions: a review",
-    "x": 6.858022075225178e-15,
-    "y": 112.0
+    "x": 8.266365894244634e-15,
+    "y": 135.0
    },
    {
     "id": "kc-54e3070b92",
@@ -2202,8 +2202,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.20517/jmi.2025.42",
     "source_title": "Advances in graph neural networks for alloy design and properties predictions: a review",
-    "x": -42.86054442489005,
-    "y": 103.47450764126411
+    "x": -51.66226336928711,
+    "y": 124.72373688902371
    },
    {
     "id": "kc-774b24955f",
@@ -2215,8 +2215,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1109/access.2024.3354809",
     "source_title": "A Systematic Review of Graph Neural Network in Healthcare-Based Applications: Recent Advances, Trends, and Future Directions",
-    "x": -79.19595949289331,
-    "y": 79.19595949289332
+    "x": -95.4594154601839,
+    "y": 95.45941546018392
    },
    {
     "id": "kc-f8917c215a",
@@ -2228,8 +2228,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1109/access.2024.3354809",
     "source_title": "A Systematic Review of Graph Neural Network in Healthcare-Based Applications: Recent Advances, Trends, and Future Directions",
-    "x": -103.47450764126411,
-    "y": 42.860544424890065
+    "x": -124.72373688902371,
+    "y": 51.66226336928714
    },
    {
     "id": "kc-00fc58d407",
@@ -2241,8 +2241,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.3389/fnins.2025.1623141",
     "source_title": "Graph neural networks in Alzheimer's disease diagnosis: a review of unimodal and multimodal advances",
-    "x": -112.0,
-    "y": 1.3716044150450356e-14
+    "x": -135.0,
+    "y": 1.6532731788489267e-14
    },
    {
     "id": "kc-609ef7f963",
@@ -2254,8 +2254,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.3389/fnins.2025.1623141",
     "source_title": "Graph neural networks in Alzheimer's disease diagnosis: a review of unimodal and multimodal advances",
-    "x": -103.47450764126413,
-    "y": -42.860544424890044
+    "x": -124.72373688902373,
+    "y": -51.6622633692871
    },
    {
     "id": "kc-3bf9581371",
@@ -2267,8 +2267,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.52202/075280-0138",
     "source_title": "GraphMP: Graph Neural Network-based Motion Planning with Efficient Graph Search",
-    "x": -79.19595949289334,
-    "y": -79.19595949289331
+    "x": -95.45941546018393,
+    "y": -95.4594154601839
    },
    {
     "id": "kc-8ad7f1d7f4",
@@ -2280,8 +2280,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.52202/068431-0427",
     "source_title": "Geodesic Graph Neural Network for Efficient Graph Representation Learning",
-    "x": -42.860544424890115,
-    "y": -103.4745076412641
+    "x": -51.662263369287196,
+    "y": -124.72373688902368
    },
    {
     "id": "kc-0a4e13ce9a",
@@ -2293,8 +2293,8 @@
     "source_type": "Hacker News",
     "source_url": "https://deepmind.com/blog/article/traffic-prediction-with-advanced-graph-neural-networks",
     "source_title": "Deepmind improves the accuracy of ETAs in Google Maps",
-    "x": -2.0574066225675533e-14,
-    "y": -112.0
+    "x": -2.4799097682733902e-14,
+    "y": -135.0
    },
    {
     "id": "kc-52e64794c9",
@@ -2306,8 +2306,8 @@
     "source_type": "Hacker News",
     "source_url": "https://deepmind.com/blog/article/traffic-prediction-with-advanced-graph-neural-networks",
     "source_title": "Traffic Prediction with Advanced Graph Neural Networks",
-    "x": 42.86054442489008,
-    "y": -103.4745076412641
+    "x": 51.66226336928715,
+    "y": -124.7237368890237
    },
    {
     "id": "kc-3a861aa129",
@@ -2319,8 +2319,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=30643520",
     "source_title": "Launch HN: Tensil (YC S19) – Open-Source ML Accelerators",
-    "x": 79.19595949289331,
-    "y": -79.19595949289334
+    "x": 95.45941546018389,
+    "y": -95.45941546018393
    },
    {
     "id": "kc-c90cf66db0",
@@ -2332,8 +2332,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=30643520",
     "source_title": "Launch HN: Tensil (YC S19) – Open-Source ML Accelerators",
-    "x": 103.4745076412641,
-    "y": -42.86054442489012
+    "x": 124.72373688902368,
+    "y": -51.6622633692872
    }
   ],
   "edges": [
@@ -3023,618 +3023,168 @@
     "kind": "supports"
    },
    {
-    "source": "kc-50384971f8",
-    "target": "kc-53f6519e49",
+    "source": "kc-bf636972d6",
+    "target": "kc-d0c035a3e6",
     "kind": "supports"
    },
    {
-    "source": "kc-50384971f8",
-    "target": "kc-b9a0b6002a",
+    "source": "kc-bf636972d6",
+    "target": "kc-bd43087c3a",
     "kind": "supports"
    },
    {
-    "source": "kc-50384971f8",
-    "target": "kc-59bd20092f",
+    "source": "kc-451c7524fc",
+    "target": "kc-bd43087c3a",
     "kind": "supports"
    },
    {
-    "source": "kc-50384971f8",
-    "target": "kc-f89f4982e3",
+    "source": "kc-451c7524fc",
+    "target": "kc-167019cb8a",
     "kind": "supports"
    },
    {
-    "source": "kc-1e850fbcba",
-    "target": "kc-bf75869435",
+    "source": "kc-2e03e1d7e1",
+    "target": "kc-bd43087c3a",
     "kind": "supports"
    },
    {
-    "source": "kc-1e850fbcba",
-    "target": "kc-b9a0b6002a",
+    "source": "kc-2e03e1d7e1",
+    "target": "kc-fbc4804534",
     "kind": "supports"
    },
    {
-    "source": "kc-fef810a6ae",
-    "target": "kc-bf75869435",
+    "source": "kc-bd43087c3a",
+    "target": "kc-167019cb8a",
     "kind": "supports"
    },
    {
-    "source": "kc-fef810a6ae",
-    "target": "kc-f289a2b5a9",
+    "source": "kc-bd43087c3a",
+    "target": "kc-59e9f2a942",
     "kind": "supports"
    },
    {
-    "source": "kc-fef810a6ae",
-    "target": "kc-c54063a605",
+    "source": "kc-bd43087c3a",
+    "target": "kc-fbc4804534",
     "kind": "supports"
    },
    {
-    "source": "kc-fef810a6ae",
-    "target": "kc-3d88c75a87",
+    "source": "kc-167019cb8a",
+    "target": "kc-59e9f2a942",
     "kind": "supports"
    },
    {
-    "source": "kc-fef810a6ae",
-    "target": "kc-c886dba568",
+    "source": "kc-167019cb8a",
+    "target": "kc-fbc4804534",
     "kind": "supports"
    },
    {
-    "source": "kc-fef810a6ae",
-    "target": "kc-9087a32610",
+    "source": "kc-167019cb8a",
+    "target": "kc-2a986f3602",
     "kind": "supports"
    },
    {
-    "source": "kc-fef810a6ae",
-    "target": "kc-f89f4982e3",
+    "source": "kc-59e9f2a942",
+    "target": "kc-fbc4804534",
     "kind": "supports"
    },
    {
-    "source": "kc-bf75869435",
-    "target": "kc-19d8f43d37",
+    "source": "kc-59e9f2a942",
+    "target": "kc-cb51e9552c",
     "kind": "supports"
    },
    {
-    "source": "kc-bf75869435",
-    "target": "kc-ad8f8b69ac",
+    "source": "kc-59e9f2a942",
+    "target": "kc-da1c5343ff",
     "kind": "supports"
    },
    {
-    "source": "kc-bf75869435",
-    "target": "kc-c54063a605",
+    "source": "kc-59e9f2a942",
+    "target": "kc-2a986f3602",
     "kind": "supports"
    },
    {
-    "source": "kc-bf75869435",
-    "target": "kc-53f6519e49",
+    "source": "kc-fbc4804534",
+    "target": "kc-2a986f3602",
     "kind": "supports"
    },
    {
-    "source": "kc-bf75869435",
-    "target": "kc-a2c6d35353",
+    "source": "kc-177bd76775",
+    "target": "kc-6cf9180e84",
     "kind": "supports"
    },
    {
-    "source": "kc-bf75869435",
-    "target": "kc-f7b38c74d7",
+    "source": "kc-ea443186e0",
+    "target": "kc-7fdb771a2e",
     "kind": "supports"
    },
    {
-    "source": "kc-bf75869435",
-    "target": "kc-c886dba568",
+    "source": "kc-ea443186e0",
+    "target": "kc-0db0ece73e",
     "kind": "supports"
    },
    {
-    "source": "kc-bf75869435",
-    "target": "kc-b9a0b6002a",
+    "source": "kc-ea443186e0",
+    "target": "kc-0eebf18563",
     "kind": "supports"
    },
    {
-    "source": "kc-bf75869435",
-    "target": "kc-59bd20092f",
+    "source": "kc-ea443186e0",
+    "target": "kc-9a86f26ee5",
     "kind": "supports"
    },
    {
-    "source": "kc-bf75869435",
-    "target": "kc-9087a32610",
+    "source": "kc-ea443186e0",
+    "target": "kc-e65cebd138",
     "kind": "supports"
    },
    {
-    "source": "kc-bf75869435",
-    "target": "kc-f89f4982e3",
+    "source": "kc-ea443186e0",
+    "target": "kc-7cfd4be640",
     "kind": "supports"
    },
    {
-    "source": "kc-19d8f43d37",
-    "target": "kc-c54063a605",
+    "source": "kc-ea443186e0",
+    "target": "kc-d08c3713b2",
     "kind": "supports"
    },
    {
-    "source": "kc-19d8f43d37",
-    "target": "kc-f7b38c74d7",
+    "source": "kc-ea443186e0",
+    "target": "kc-8736732c7d",
     "kind": "supports"
    },
    {
-    "source": "kc-19d8f43d37",
-    "target": "kc-b9a0b6002a",
+    "source": "kc-ea443186e0",
+    "target": "kc-1b3a360fa1",
     "kind": "supports"
    },
    {
-    "source": "kc-f289a2b5a9",
-    "target": "kc-3d88c75a87",
+    "source": "kc-ea443186e0",
+    "target": "kc-f03c909328",
     "kind": "supports"
    },
    {
-    "source": "kc-f289a2b5a9",
-    "target": "kc-597b6482b3",
+    "source": "kc-ea443186e0",
+    "target": "kc-2192758123",
     "kind": "supports"
    },
    {
-    "source": "kc-f289a2b5a9",
-    "target": "kc-9087a32610",
+    "source": "kc-ea443186e0",
+    "target": "kc-fe79cc687a",
     "kind": "supports"
    },
    {
-    "source": "kc-ad8f8b69ac",
-    "target": "kc-c54063a605",
+    "source": "kc-ea443186e0",
+    "target": "kc-5587a179f6",
     "kind": "supports"
    },
    {
-    "source": "kc-ad8f8b69ac",
-    "target": "kc-53f6519e49",
+    "source": "kc-ea443186e0",
+    "target": "kc-a18e455b10",
     "kind": "supports"
    },
    {
-    "source": "kc-ad8f8b69ac",
-    "target": "kc-b9a0b6002a",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-ad8f8b69ac",
-    "target": "kc-59bd20092f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-ad8f8b69ac",
-    "target": "kc-f89f4982e3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-c54063a605",
-    "target": "kc-53f6519e49",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-c54063a605",
-    "target": "kc-b9a0b6002a",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-c54063a605",
-    "target": "kc-59bd20092f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-c54063a605",
-    "target": "kc-f89f4982e3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-3d88c75a87",
-    "target": "kc-c886dba568",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-53f6519e49",
-    "target": "kc-a2c6d35353",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-53f6519e49",
-    "target": "kc-b9a0b6002a",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-53f6519e49",
-    "target": "kc-59bd20092f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-53f6519e49",
-    "target": "kc-f89f4982e3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-a2c6d35353",
-    "target": "kc-b9a0b6002a",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-a2c6d35353",
-    "target": "kc-59bd20092f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-f7b38c74d7",
-    "target": "kc-c886dba568",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-b9a0b6002a",
-    "target": "kc-59bd20092f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-b9a0b6002a",
-    "target": "kc-f89f4982e3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-59bd20092f",
-    "target": "kc-f89f4982e3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-2f9d983a58",
-    "target": "kc-771a8eda61",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-35b4b618bf",
-    "target": "kc-0b01e6fa6f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-35b4b618bf",
-    "target": "kc-023676a56e",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-e8bb7fbabe",
-    "target": "kc-c76b16142b",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-e8bb7fbabe",
-    "target": "kc-9920f75156",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-e8bb7fbabe",
-    "target": "kc-5d5dc8cda3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-e8bb7fbabe",
-    "target": "kc-a6dd8a3bb3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-e8bb7fbabe",
-    "target": "kc-11865523ca",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-e8bb7fbabe",
-    "target": "kc-0b01e6fa6f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-e8bb7fbabe",
-    "target": "kc-023676a56e",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-e8bb7fbabe",
-    "target": "kc-1a0c073c27",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-654abd1633",
-    "target": "kc-ef573eb779",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-654abd1633",
-    "target": "kc-0b01e6fa6f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-654abd1633",
-    "target": "kc-1f096743d8",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-4191ecc111",
-    "target": "kc-93230ec515",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-4191ecc111",
-    "target": "kc-c76b16142b",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-4191ecc111",
-    "target": "kc-0b01e6fa6f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-4191ecc111",
-    "target": "kc-1a0c073c27",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-e21ae66411",
-    "target": "kc-5f6e6aebc3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-93230ec515",
-    "target": "kc-63274234f3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-93230ec515",
-    "target": "kc-c76b16142b",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-93230ec515",
-    "target": "kc-0b01e6fa6f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-93230ec515",
-    "target": "kc-023676a56e",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-93230ec515",
-    "target": "kc-1a0c073c27",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-5f6e6aebc3",
-    "target": "kc-c76b16142b",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-5f6e6aebc3",
-    "target": "kc-54ee3cf62b",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-5f6e6aebc3",
-    "target": "kc-5d5dc8cda3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-5f6e6aebc3",
-    "target": "kc-a6dd8a3bb3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-63274234f3",
-    "target": "kc-c76b16142b",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-63274234f3",
-    "target": "kc-9920f75156",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-63274234f3",
-    "target": "kc-5d5dc8cda3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-63274234f3",
-    "target": "kc-a6dd8a3bb3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-63274234f3",
-    "target": "kc-11865523ca",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-63274234f3",
-    "target": "kc-0b01e6fa6f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-63274234f3",
-    "target": "kc-023676a56e",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-63274234f3",
-    "target": "kc-1a0c073c27",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-63274234f3",
-    "target": "kc-8093870e28",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-c76b16142b",
-    "target": "kc-ef573eb779",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-c76b16142b",
-    "target": "kc-54ee3cf62b",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-c76b16142b",
-    "target": "kc-9920f75156",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-c76b16142b",
-    "target": "kc-5d5dc8cda3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-c76b16142b",
-    "target": "kc-a6dd8a3bb3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-c76b16142b",
-    "target": "kc-11865523ca",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-c76b16142b",
-    "target": "kc-0b01e6fa6f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-c76b16142b",
-    "target": "kc-023676a56e",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-c76b16142b",
-    "target": "kc-1a0c073c27",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-ef573eb779",
-    "target": "kc-54ee3cf62b",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-ef573eb779",
-    "target": "kc-0b01e6fa6f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-54ee3cf62b",
-    "target": "kc-11865523ca",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-54ee3cf62b",
-    "target": "kc-1a0c073c27",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-9920f75156",
-    "target": "kc-5d5dc8cda3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-9920f75156",
-    "target": "kc-a6dd8a3bb3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-9920f75156",
-    "target": "kc-11865523ca",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-9920f75156",
-    "target": "kc-0b01e6fa6f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-9920f75156",
-    "target": "kc-1a0c073c27",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-5d5dc8cda3",
-    "target": "kc-a6dd8a3bb3",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-5d5dc8cda3",
-    "target": "kc-11865523ca",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-5d5dc8cda3",
-    "target": "kc-0b01e6fa6f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-5d5dc8cda3",
-    "target": "kc-023676a56e",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-5d5dc8cda3",
-    "target": "kc-1a0c073c27",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-a6dd8a3bb3",
-    "target": "kc-11865523ca",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-a6dd8a3bb3",
-    "target": "kc-0b01e6fa6f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-a6dd8a3bb3",
-    "target": "kc-023676a56e",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-a6dd8a3bb3",
-    "target": "kc-1f096743d8",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-a6dd8a3bb3",
-    "target": "kc-1a0c073c27",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-a6dd8a3bb3",
-    "target": "kc-8093870e28",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-11865523ca",
-    "target": "kc-0b01e6fa6f",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-11865523ca",
-    "target": "kc-1f096743d8",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-11865523ca",
-    "target": "kc-1a0c073c27",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-0b01e6fa6f",
-    "target": "kc-023676a56e",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-0b01e6fa6f",
-    "target": "kc-1a0c073c27",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-0b01e6fa6f",
-    "target": "kc-8093870e28",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-023676a56e",
-    "target": "kc-8093870e28",
+    "source": "kc-ea443186e0",
+    "target": "kc-515fe243a5",
     "kind": "supports"
    },
    {
@@ -4220,6 +3770,616 @@
    {
     "source": "kc-a18e455b10",
     "target": "kc-515fe243a5",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-50384971f8",
+    "target": "kc-53f6519e49",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-50384971f8",
+    "target": "kc-b9a0b6002a",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-50384971f8",
+    "target": "kc-59bd20092f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-50384971f8",
+    "target": "kc-f89f4982e3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-1e850fbcba",
+    "target": "kc-bf75869435",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-1e850fbcba",
+    "target": "kc-b9a0b6002a",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-fef810a6ae",
+    "target": "kc-bf75869435",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-fef810a6ae",
+    "target": "kc-f289a2b5a9",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-fef810a6ae",
+    "target": "kc-c54063a605",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-fef810a6ae",
+    "target": "kc-3d88c75a87",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-fef810a6ae",
+    "target": "kc-c886dba568",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-fef810a6ae",
+    "target": "kc-9087a32610",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-fef810a6ae",
+    "target": "kc-f89f4982e3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-bf75869435",
+    "target": "kc-19d8f43d37",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-bf75869435",
+    "target": "kc-ad8f8b69ac",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-bf75869435",
+    "target": "kc-c54063a605",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-bf75869435",
+    "target": "kc-53f6519e49",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-bf75869435",
+    "target": "kc-a2c6d35353",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-bf75869435",
+    "target": "kc-f7b38c74d7",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-bf75869435",
+    "target": "kc-c886dba568",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-bf75869435",
+    "target": "kc-b9a0b6002a",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-bf75869435",
+    "target": "kc-59bd20092f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-bf75869435",
+    "target": "kc-9087a32610",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-bf75869435",
+    "target": "kc-f89f4982e3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-19d8f43d37",
+    "target": "kc-c54063a605",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-19d8f43d37",
+    "target": "kc-f7b38c74d7",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-19d8f43d37",
+    "target": "kc-b9a0b6002a",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-f289a2b5a9",
+    "target": "kc-3d88c75a87",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-f289a2b5a9",
+    "target": "kc-597b6482b3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-f289a2b5a9",
+    "target": "kc-9087a32610",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-ad8f8b69ac",
+    "target": "kc-c54063a605",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-ad8f8b69ac",
+    "target": "kc-53f6519e49",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-ad8f8b69ac",
+    "target": "kc-b9a0b6002a",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-ad8f8b69ac",
+    "target": "kc-59bd20092f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-ad8f8b69ac",
+    "target": "kc-f89f4982e3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-c54063a605",
+    "target": "kc-53f6519e49",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-c54063a605",
+    "target": "kc-b9a0b6002a",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-c54063a605",
+    "target": "kc-59bd20092f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-c54063a605",
+    "target": "kc-f89f4982e3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-3d88c75a87",
+    "target": "kc-c886dba568",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-53f6519e49",
+    "target": "kc-a2c6d35353",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-53f6519e49",
+    "target": "kc-b9a0b6002a",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-53f6519e49",
+    "target": "kc-59bd20092f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-53f6519e49",
+    "target": "kc-f89f4982e3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-a2c6d35353",
+    "target": "kc-b9a0b6002a",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-a2c6d35353",
+    "target": "kc-59bd20092f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-f7b38c74d7",
+    "target": "kc-c886dba568",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-b9a0b6002a",
+    "target": "kc-59bd20092f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-b9a0b6002a",
+    "target": "kc-f89f4982e3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-59bd20092f",
+    "target": "kc-f89f4982e3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-35b4b618bf",
+    "target": "kc-0b01e6fa6f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-35b4b618bf",
+    "target": "kc-023676a56e",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-e8bb7fbabe",
+    "target": "kc-c76b16142b",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-e8bb7fbabe",
+    "target": "kc-9920f75156",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-e8bb7fbabe",
+    "target": "kc-5d5dc8cda3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-e8bb7fbabe",
+    "target": "kc-a6dd8a3bb3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-e8bb7fbabe",
+    "target": "kc-11865523ca",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-e8bb7fbabe",
+    "target": "kc-0b01e6fa6f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-e8bb7fbabe",
+    "target": "kc-023676a56e",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-e8bb7fbabe",
+    "target": "kc-1a0c073c27",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-654abd1633",
+    "target": "kc-ef573eb779",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-654abd1633",
+    "target": "kc-0b01e6fa6f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-654abd1633",
+    "target": "kc-1f096743d8",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-4191ecc111",
+    "target": "kc-93230ec515",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-4191ecc111",
+    "target": "kc-c76b16142b",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-4191ecc111",
+    "target": "kc-0b01e6fa6f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-4191ecc111",
+    "target": "kc-1a0c073c27",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-e21ae66411",
+    "target": "kc-5f6e6aebc3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-93230ec515",
+    "target": "kc-63274234f3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-93230ec515",
+    "target": "kc-c76b16142b",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-93230ec515",
+    "target": "kc-0b01e6fa6f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-93230ec515",
+    "target": "kc-023676a56e",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-93230ec515",
+    "target": "kc-1a0c073c27",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-5f6e6aebc3",
+    "target": "kc-c76b16142b",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-5f6e6aebc3",
+    "target": "kc-54ee3cf62b",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-5f6e6aebc3",
+    "target": "kc-5d5dc8cda3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-5f6e6aebc3",
+    "target": "kc-a6dd8a3bb3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-63274234f3",
+    "target": "kc-c76b16142b",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-63274234f3",
+    "target": "kc-9920f75156",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-63274234f3",
+    "target": "kc-5d5dc8cda3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-63274234f3",
+    "target": "kc-a6dd8a3bb3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-63274234f3",
+    "target": "kc-11865523ca",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-63274234f3",
+    "target": "kc-0b01e6fa6f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-63274234f3",
+    "target": "kc-023676a56e",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-63274234f3",
+    "target": "kc-1a0c073c27",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-63274234f3",
+    "target": "kc-8093870e28",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-c76b16142b",
+    "target": "kc-ef573eb779",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-c76b16142b",
+    "target": "kc-54ee3cf62b",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-c76b16142b",
+    "target": "kc-9920f75156",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-c76b16142b",
+    "target": "kc-5d5dc8cda3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-c76b16142b",
+    "target": "kc-a6dd8a3bb3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-c76b16142b",
+    "target": "kc-11865523ca",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-c76b16142b",
+    "target": "kc-0b01e6fa6f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-c76b16142b",
+    "target": "kc-023676a56e",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-c76b16142b",
+    "target": "kc-1a0c073c27",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-ef573eb779",
+    "target": "kc-54ee3cf62b",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-ef573eb779",
+    "target": "kc-0b01e6fa6f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-54ee3cf62b",
+    "target": "kc-11865523ca",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-54ee3cf62b",
+    "target": "kc-1a0c073c27",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-9920f75156",
+    "target": "kc-5d5dc8cda3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-9920f75156",
+    "target": "kc-a6dd8a3bb3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-9920f75156",
+    "target": "kc-11865523ca",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-9920f75156",
+    "target": "kc-0b01e6fa6f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-9920f75156",
+    "target": "kc-1a0c073c27",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-5d5dc8cda3",
+    "target": "kc-a6dd8a3bb3",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-5d5dc8cda3",
+    "target": "kc-11865523ca",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-5d5dc8cda3",
+    "target": "kc-0b01e6fa6f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-5d5dc8cda3",
+    "target": "kc-023676a56e",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-5d5dc8cda3",
+    "target": "kc-1a0c073c27",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-a6dd8a3bb3",
+    "target": "kc-11865523ca",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-a6dd8a3bb3",
+    "target": "kc-0b01e6fa6f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-a6dd8a3bb3",
+    "target": "kc-023676a56e",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-a6dd8a3bb3",
+    "target": "kc-1f096743d8",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-a6dd8a3bb3",
+    "target": "kc-1a0c073c27",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-a6dd8a3bb3",
+    "target": "kc-8093870e28",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-11865523ca",
+    "target": "kc-0b01e6fa6f",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-11865523ca",
+    "target": "kc-1f096743d8",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-11865523ca",
+    "target": "kc-1a0c073c27",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-0b01e6fa6f",
+    "target": "kc-023676a56e",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-0b01e6fa6f",
+    "target": "kc-1a0c073c27",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-0b01e6fa6f",
+    "target": "kc-8093870e28",
+    "kind": "supports"
+   },
+   {
+    "source": "kc-023676a56e",
+    "target": "kc-8093870e28",
     "kind": "supports"
    },
    {
@@ -5003,76 +5163,6 @@
     "kind": "supports"
    },
    {
-    "source": "kc-2e03e1d7e1",
-    "target": "kc-bd43087c3a",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-2e03e1d7e1",
-    "target": "kc-fbc4804534",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-bd43087c3a",
-    "target": "kc-167019cb8a",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-bd43087c3a",
-    "target": "kc-59e9f2a942",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-bd43087c3a",
-    "target": "kc-fbc4804534",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-167019cb8a",
-    "target": "kc-59e9f2a942",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-167019cb8a",
-    "target": "kc-fbc4804534",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-167019cb8a",
-    "target": "kc-2a986f3602",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-59e9f2a942",
-    "target": "kc-fbc4804534",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-59e9f2a942",
-    "target": "kc-cb51e9552c",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-59e9f2a942",
-    "target": "kc-da1c5343ff",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-59e9f2a942",
-    "target": "kc-2a986f3602",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-fbc4804534",
-    "target": "kc-2a986f3602",
-    "kind": "supports"
-   },
-   {
-    "source": "kc-177bd76775",
-    "target": "kc-6cf9180e84",
-    "kind": "supports"
-   },
-   {
     "source": "kc-a5353d9d12",
     "target": "kc-58d0feb9bb",
     "kind": "supports"
@@ -5225,11 +5315,11 @@
   ],
   "topics": [
    "knowledge graph construction",
+   "LLM agent reliability evaluation",
+   "continual learning catastrophic forgetting",
    "retrieval augmented generation evaluation",
    "semaglutide cardiovascular outcomes",
-   "continual learning catastrophic forgetting",
    "federated learning privacy",
-   "LLM agent reliability evaluation",
    "graph neural network advances"
   ]
  },
@@ -5254,8 +5344,8 @@
   }
  ],
  "cloud": {
-  "updated": 1796956419.5902283,
-  "runner": "48698975484",
+  "updated": 1797014443.589174,
+  "runner": "48849760247",
   "repo": "zacrisy/open-net-agent"
  }
 }
