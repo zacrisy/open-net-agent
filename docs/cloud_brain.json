@@ -1,23 +1,23 @@
 {
  "learning": {
-  "cycle_id": "9d54a4f0c08f",
+  "cycle_id": "7fb7fcb561cb",
   "topic": "EVOLUTION",
   "stage": "complete",
-  "started": 1798181692.6180296,
-  "elapsed": 0.2
+  "started": 1798209319.856043,
+  "elapsed": 0.3
  },
  "auto": {
   "enabled": false,
   "interval": 20,
   "next": null,
-  "last": 1798181692.8495867,
+  "last": 1798209320.1472602,
   "last_kind": "evolve"
  },
  "metrics": {
   "cards": 198,
   "active": 196,
   "disputed": 2,
-  "cycles": 2415,
+  "cycles": 2430,
   "topics": [
    {
     "topic": "LLM agent reliability evaluation",
@@ -75,7 +75,7 @@
   "feedback": 1,
   "feedback_open": 0,
   "improvements": 1,
-  "quiz": 4800,
+  "quiz": 4830,
   "retention": 1.0,
   "tiers": {
    "hot": 198
@@ -83,10 +83,10 @@
  },
  "cycles": [
   {
-   "id": "9d54a4f0c08f",
+   "id": "7fb7fcb561cb",
    "topic": "EVOLUTION",
-   "started": 1798181692.6181033,
-   "finished": 1798181692.8496904,
+   "started": 1798209319.8562021,
+   "finished": 1798209320.1474028,
    "stage": "complete",
    "sources": 0,
    "cards": 198,
@@ -95,60 +95,60 @@
    "status": "complete"
   },
   {
-   "id": "88336d2d9ce2",
+   "id": "3deaaeb3ccdc",
+   "topic": "knowledge graph construction",
+   "started": 1798209307.7938855,
+   "finished": 1798209318.698175,
+   "stage": "complete",
+   "sources": 13,
+   "cards": 2,
+   "new_cards": 0,
+   "conflicts": 1,
+   "status": "complete"
+  },
+  {
+   "id": "9e6ece157b68",
+   "topic": "continual learning catastrophic forgetting",
+   "started": 1798209305.7575257,
+   "finished": 1798209307.4239357,
+   "stage": "complete",
+   "sources": 13,
+   "cards": 0,
+   "new_cards": 0,
+   "conflicts": 0,
+   "status": "complete"
+  },
+  {
+   "id": "4ef1333119aa",
+   "topic": "EVOLUTION",
+   "started": 1798209305.4503748,
+   "finished": 1798209305.7489147,
+   "stage": "complete",
+   "sources": 0,
+   "cards": 198,
+   "new_cards": 0,
+   "conflicts": 2,
+   "status": "complete"
+  },
+  {
+   "id": "bc72ffb6427e",
+   "topic": "retrieval augmented generation evaluation",
+   "started": 1798209295.3963842,
+   "finished": 1798209304.99117,
+   "stage": "complete",
+   "sources": 15,
+   "cards": 0,
+   "new_cards": 0,
+   "conflicts": 0,
+   "status": "complete"
+  },
+  {
+   "id": "97e9b1b38224",
    "topic": "Python asyncio event loop",
-   "started": 1798181688.5993195,
-   "finished": 1798181691.31808,
+   "started": 1798209293.36617,
+   "finished": 1798209295.0286539,
    "stage": "complete",
    "sources": 9,
-   "cards": 0,
-   "new_cards": 0,
-   "conflicts": 0,
-   "status": "complete"
-  },
-  {
-   "id": "ff6637729607",
-   "topic": "semaglutide cardiovascular outcomes",
-   "started": 1798181682.5679421,
-   "finished": 1798181686.8364043,
-   "stage": "complete",
-   "sources": 6,
-   "cards": 0,
-   "new_cards": 0,
-   "conflicts": 0,
-   "status": "complete"
-  },
-  {
-   "id": "0b6cc11913bb",
-   "topic": "EVOLUTION",
-   "started": 1798181682.3304393,
-   "finished": 1798181682.5613415,
-   "stage": "complete",
-   "sources": 0,
-   "cards": 198,
-   "new_cards": 0,
-   "conflicts": 2,
-   "status": "complete"
-  },
-  {
-   "id": "013838211759",
-   "topic": "graph neural network advances",
-   "started": 1798181658.2431126,
-   "finished": 1798181680.7351005,
-   "stage": "complete",
-   "sources": 7,
-   "cards": 0,
-   "new_cards": 0,
-   "conflicts": 0,
-   "status": "complete"
-  },
-  {
-   "id": "69c0dd492af6",
-   "topic": "federated learning privacy",
-   "started": 1798181652.210889,
-   "finished": 1798181658.017823,
-   "stage": "complete",
-   "sources": 16,
    "cards": 0,
    "new_cards": 0,
    "conflicts": 0,
@@ -265,7 +265,7 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.18653/v1/2022.emnlp-main.1",
     "source_title": "Generative Knowledge Graph Construction: A Review",
-    "x": 140.0,
+    "x": 129.0,
     "y": 0.0
    },
    {
@@ -278,8 +278,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.7544/issn1000-1239.2016.20148228",
     "source_title": "Knowledge Graph Construction Techniques",
-    "x": 136.4899077054553,
-    "y": 31.152930753884014
+    "x": 125.76570067145525,
+    "y": 28.705200480364557
    },
    {
     "id": "kc-adcac89c4a",
@@ -291,8 +291,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.54254/2755-2721/4/2023361",
     "source_title": "A review on the construction and application of medical knowledge graph",
-    "x": 126.13564150633869,
-    "y": 60.743723476458136
+    "x": 116.22498395941207,
+    "y": 55.971002346165
    },
    {
     "id": "kc-5597597d70",
@@ -304,8 +304,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.54254/2755-2721/4/2023361",
     "source_title": "A review on the construction and application of medical knowledge graph",
-    "x": 109.45640754552417,
-    "y": 87.2885722602227
+    "x": 100.85626123837585,
+    "y": 80.43018443977662
    },
    {
     "id": "kc-8c574c183b",
@@ -317,8 +317,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.18653/v1/2022.emnlp-main.1",
     "source_title": "Generative Knowledge Graph Construction: A Review",
-    "x": 87.28857226022271,
-    "y": 109.45640754552417
+    "x": 80.43018443977664,
+    "y": 100.85626123837585
    },
    {
     "id": "kc-423f0f18e2",
@@ -330,8 +330,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.18653/v1/2022.emnlp-main.1",
     "source_title": "Generative Knowledge Graph Construction: A Review",
-    "x": 60.74372347645814,
-    "y": 126.13564150633869
+    "x": 55.97100234616501,
+    "y": 116.22498395941207
    },
    {
     "id": "kc-ca1c801090",
@@ -343,8 +343,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=48981136",
     "source_title": "Launch HN: Bloomy (YC S26) – AI-powered mastery learning for K-12",
-    "x": 31.15293075388402,
-    "y": 136.4899077054553
+    "x": 28.705200480364564,
+    "y": 125.76570067145525
    },
    {
     "id": "kc-f4d900056a",
@@ -356,8 +356,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=48981136",
     "source_title": "Launch HN: Bloomy (YC S26) – AI-powered mastery learning for K-12",
-    "x": 8.572527594031473e-15,
-    "y": 140.0
+    "x": 7.898971854500428e-15,
+    "y": 129.0
    },
    {
     "id": "kc-7d3921bef7",
@@ -369,8 +369,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.59350/1a4tv-e9903",
     "source_title": "Automated Knowledge Graph Construction with Large Language Models",
-    "x": -31.152930753884007,
-    "y": 136.4899077054553
+    "x": -28.70520048036455,
+    "y": 125.76570067145525
    },
    {
     "id": "kc-6858de8ca2",
@@ -382,8 +382,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.59350/1a4tv-e9903",
     "source_title": "Automated Knowledge Graph Construction with Large Language Models",
-    "x": -60.74372347645813,
-    "y": 126.13564150633869
+    "x": -55.971002346164994,
+    "y": 116.22498395941207
    },
    {
     "id": "kc-67084aa71f",
@@ -395,8 +395,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.5220/0010055301530160",
     "source_title": "Cold Start of Enterprise Knowledge Graph Construction",
-    "x": -87.2885722602227,
-    "y": 109.45640754552419
+    "x": -80.43018443977662,
+    "y": 100.85626123837586
    },
    {
     "id": "kc-4f7d540e73",
@@ -408,8 +408,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.7717/peerj-cs.2768/fig-2",
     "source_title": "Figure 2: Knowledge graph construction process.",
-    "x": -109.45640754552413,
-    "y": 87.28857226022275
+    "x": -100.85626123837581,
+    "y": 80.43018443977668
    },
    {
     "id": "kc-4299879fe8",
@@ -421,8 +421,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1162/qss_a_00226/v1/review1",
     "source_title": "Review for \"Wikinformetrics: Construction and description of an open Wikipedia knowledge graph dataset for informetric purposes\"",
-    "x": -126.13564150633866,
-    "y": 60.74372347645815
+    "x": -116.22498395941206,
+    "y": 55.971002346165015
    },
    {
     "id": "kc-f44787f5f5",
@@ -434,8 +434,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.21203/rs.3.rs-2589475/v2",
     "source_title": "WITHDRAWN: Document-Level Relation Extraction based Knowledge Graph Construction for Industrial Domain",
-    "x": -136.48990770545532,
-    "y": 31.15293075388397
+    "x": -125.76570067145526,
+    "y": 28.705200480364518
    },
    {
     "id": "kc-760b6ab19f",
@@ -447,8 +447,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.21203/rs.3.rs-2589475/v2",
     "source_title": "WITHDRAWN: Document-Level Relation Extraction based Knowledge Graph Construction for Industrial Domain",
-    "x": -140.0,
-    "y": 1.7145055188062946e-14
+    "x": -129.0,
+    "y": 1.5797943709000856e-14
    },
    {
     "id": "kc-f18f1dfb61",
@@ -460,8 +460,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1109/cse-euc.2017.181",
     "source_title": "Review of Development and Construction of Uyghur Knowledge Graph",
-    "x": -136.48990770545532,
-    "y": -31.152930753883936
+    "x": -125.76570067145526,
+    "y": -28.705200480364486
    },
    {
     "id": "kc-fba2939df1",
@@ -473,8 +473,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1109/cse-euc.2017.181",
     "source_title": "Review of Development and Construction of Uyghur Knowledge Graph",
-    "x": -126.13564150633869,
-    "y": -60.74372347645812
+    "x": -116.22498395941207,
+    "y": -55.97100234616498
    },
    {
     "id": "kc-b8446b1466",
@@ -486,8 +486,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.heliyon.2024.e25383",
     "source_title": "A systematic literature review of knowledge graph construction and application in education",
-    "x": -109.45640754552414,
-    "y": -87.28857226022274
+    "x": -100.85626123837582,
+    "y": -80.43018443977667
    },
    {
     "id": "kc-bcc8ffd5b5",
@@ -499,8 +499,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.heliyon.2024.e25383",
     "source_title": "A systematic literature review of knowledge graph construction and application in education",
-    "x": -87.28857226022272,
-    "y": -109.45640754552416
+    "x": -80.43018443977665,
+    "y": -100.85626123837584
    },
    {
     "id": "kc-2b80e6da65",
@@ -512,8 +512,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.cageo.2022.105082",
     "source_title": "Knowledge graph construction and application in geosciences: A review",
-    "x": -60.74372347645816,
-    "y": -126.13564150633866
+    "x": -55.97100234616502,
+    "y": -116.22498395941206
    },
    {
     "id": "kc-06705d6a5f",
@@ -525,8 +525,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.cageo.2022.105082",
     "source_title": "Knowledge graph construction and application in geosciences: A review",
-    "x": -31.152930753884043,
-    "y": -136.4899077054553
+    "x": -28.70520048036458,
+    "y": -125.76570067145525
    },
    {
     "id": "kc-af49e0fb23",
@@ -538,8 +538,8 @@
     "source_type": "Hacker News",
     "source_url": "https://research.fb.com/publications/using-local-knowledge-graph-construction-to-scale-seq2seq-models-to-multi-document-inputs/",
     "source_title": "Local Knowledge Graph Construction to Scale Seq2Seq Models",
-    "x": -2.5717582782094416e-14,
-    "y": -140.0
+    "x": -2.3696915563501283e-14,
+    "y": -129.0
    },
    {
     "id": "kc-a6ed9cd933",
@@ -551,8 +551,8 @@
     "source_type": "arXiv",
     "source_url": "https://arxiv.org/abs/1906.05317",
     "source_title": "Comet: Commonsense Transformers for Automatic Knowledge Graph Construction",
-    "x": 31.15293075388387,
-    "y": -136.48990770545535
+    "x": 28.70520048036442,
+    "y": -125.76570067145528
    },
    {
     "id": "kc-7793a9b79a",
@@ -564,8 +564,8 @@
     "source_type": "Hacker News",
     "source_url": "https://www.mdpi.com/2227-7390/11/23/4852",
     "source_title": "Event-Centric Temporal Knowledge Graph Construction: A Survey",
-    "x": 60.743723476458115,
-    "y": -126.1356415063387
+    "x": 55.97100234616497,
+    "y": -116.22498395941209
    },
    {
     "id": "kc-60f59605ae",
@@ -577,8 +577,8 @@
     "source_type": "arXiv",
     "source_url": "https://arxiv.org/abs/2510.20345",
     "source_title": "LLM-empowered knowledge graph construction: A survey",
-    "x": 87.28857226022268,
-    "y": -109.45640754552419
+    "x": 80.43018443977661,
+    "y": -100.85626123837586
    },
    {
     "id": "kc-2105554487",
@@ -590,8 +590,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1007/978-3-030-12375-8",
     "source_title": "Domain-Specific Knowledge Graph Construction",
-    "x": 109.45640754552416,
-    "y": -87.28857226022272
+    "x": 100.85626123837584,
+    "y": -80.43018443977665
    },
    {
     "id": "kc-3133e591e9",
@@ -603,8 +603,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1145/3618295",
     "source_title": "A Comprehensive Survey on Automatic Knowledge Graph Construction",
-    "x": 126.13564150633871,
-    "y": -60.74372347645805
+    "x": 116.2249839594121,
+    "y": -55.971002346164916
    },
    {
     "id": "kc-1db40929de",
@@ -616,8 +616,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1145/3618295",
     "source_title": "A Comprehensive Survey on Automatic Knowledge Graph Construction",
-    "x": 136.4899077054553,
-    "y": -31.15293075388405
+    "x": 125.76570067145524,
+    "y": -28.70520048036459
    },
    {
     "id": "kc-5375476284",
@@ -629,7 +629,7 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.18576/amis/210114",
     "source_title": "A Mathematical Review of Statistical Evaluation, Reliability, and Risk in LLM-Based Software Engineering Agents",
-    "x": 148.0,
+    "x": 136.0,
     "y": 0.0
    },
    {
@@ -642,8 +642,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.18576/amis/210114",
     "source_title": "A Mathematical Review of Statistical Evaluation, Reliability, and Risk in LLM-Based Software Engineering Agents",
-    "x": 140.7563644116827,
-    "y": 45.73451516749221
+    "x": 129.34368621614087,
+    "y": 42.026311234992846
    },
    {
     "id": "kc-bf636972d6",
@@ -655,8 +655,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.51584/ijrias.2026.11110079",
     "source_title": "Evaluating Tool Selection and Execution Reliability in LLM-Based Agents: A Survey",
-    "x": 119.73451516749222,
-    "y": 86.99221733928603
+    "x": 110.02631123499285,
+    "y": 79.93879431177635
    },
    {
     "id": "kc-451c7524fc",
@@ -668,8 +668,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.51584/ijrias.2026.11110079",
     "source_title": "Evaluating Tool Selection and Execution Reliability in LLM-Based Agents: A Survey",
-    "x": 86.99221733928603,
-    "y": 119.73451516749222
+    "x": 79.93879431177635,
+    "y": 110.02631123499285
    },
    {
     "id": "kc-d0c035a3e6",
@@ -681,8 +681,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.36227/techrxiv.177222530.04005985/v1",
     "source_title": "The Evaluation Challenge of Agency: Reliability, Contamination, and Evolution in LLM Agents",
-    "x": 45.73451516749222,
-    "y": 140.7563644116827
+    "x": 42.02631123499285,
+    "y": 129.34368621614087
    },
    {
     "id": "kc-2e03e1d7e1",
@@ -694,8 +694,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.36227/techrxiv.177222530.04005985/v1",
     "source_title": "The Evaluation Challenge of Agency: Reliability, Contamination, and Evolution in LLM Agents",
-    "x": 9.062386313690414e-15,
-    "y": 148.0
+    "x": 8.327598234202001e-15,
+    "y": 136.0
    },
    {
     "id": "kc-77196a8a40",
@@ -707,8 +707,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.17605/osf.io/r6cnq",
     "source_title": "Reliability and Risk-of-Bias in the Evaluation of LLM-based Agents: A Systematic Literature Review",
-    "x": -45.734515167492205,
-    "y": 140.75636441168274
+    "x": -42.02631123499284,
+    "y": 129.3436862161409
    },
    {
     "id": "kc-bd43087c3a",
@@ -720,8 +720,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.17605/osf.io/r6cnq",
     "source_title": "Reliability and Risk-of-Bias in the Evaluation of LLM-based Agents: A Systematic Literature Review",
-    "x": -86.99221733928601,
-    "y": 119.73451516749222
+    "x": -79.93879431177633,
+    "y": 110.02631123499285
    },
    {
     "id": "kc-51e9ee9008",
@@ -733,8 +733,8 @@
     "source_type": "arXiv",
     "source_url": "https://doi.org/10.48550/arxiv.2602.19843",
     "source_title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
-    "x": -119.7345151674922,
-    "y": 86.99221733928604
+    "x": -110.02631123499283,
+    "y": 79.93879431177636
    },
    {
     "id": "kc-167019cb8a",
@@ -746,8 +746,8 @@
     "source_type": "arXiv",
     "source_url": "https://doi.org/10.48550/arxiv.2602.19843",
     "source_title": "MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems",
-    "x": -140.7563644116827,
-    "y": 45.73451516749223
+    "x": -129.34368621614087,
+    "y": 42.02631123499286
    },
    {
     "id": "kc-59e9f2a942",
@@ -759,8 +759,8 @@
     "source_type": "arXiv",
     "source_url": "https://doi.org/10.48550/arxiv.2601.06112",
     "source_title": "ReliabilityBench: Evaluating LLM Agent Reliability Under Production-Like Stress Conditions",
-    "x": -148.0,
-    "y": 1.8124772627380827e-14
+    "x": -136.0,
+    "y": 1.6655196468404002e-14
    },
    {
     "id": "kc-63b34d8ffc",
@@ -772,8 +772,8 @@
     "source_type": "arXiv",
     "source_url": "https://doi.org/10.48550/arxiv.2601.06112",
     "source_title": "ReliabilityBench: Evaluating LLM Agent Reliability Under Production-Like Stress Conditions",
-    "x": -140.75636441168277,
-    "y": -45.73451516749214
+    "x": -129.34368621614092,
+    "y": -42.026311234992775
    },
    {
     "id": "kc-fbc4804534",
@@ -785,8 +785,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.5281/zenodo.23283517",
     "source_title": "Evaluating Reliability of LLM-Based Agentic AI Systems: A Failure Taxonomy and the Agent Reliability Assurance Framework",
-    "x": -119.73451516749223,
-    "y": -86.99221733928601
+    "x": -110.02631123499287,
+    "y": -79.93879431177633
    },
    {
     "id": "kc-4472afd11a",
@@ -798,8 +798,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.5281/zenodo.23283517",
     "source_title": "Evaluating Reliability of LLM-Based Agentic AI Systems: A Failure Taxonomy and the Agent Reliability Assurance Framework",
-    "x": -86.99221733928604,
-    "y": -119.7345151674922
+    "x": -79.93879431177636,
+    "y": -110.02631123499283
    },
    {
     "id": "kc-cb51e9552c",
@@ -811,8 +811,8 @@
     "source_type": "arXiv",
     "source_url": "http://arxiv.org/abs/2609.21267v1",
     "source_title": "Efficient Benchmarking in Production: A Study of an Evolving LLM Agent",
-    "x": -45.73451516749224,
-    "y": -140.7563644116827
+    "x": -42.02631123499287,
+    "y": -129.34368621614087
    },
    {
     "id": "kc-da1c5343ff",
@@ -824,8 +824,8 @@
     "source_type": "arXiv",
     "source_url": "http://arxiv.org/abs/2609.21267v1",
     "source_title": "Efficient Benchmarking in Production: A Study of an Evolving LLM Agent",
-    "x": -2.718715894107124e-14,
-    "y": -148.0
+    "x": -2.4982794702606005e-14,
+    "y": -136.0
    },
    {
     "id": "kc-177bd76775",
@@ -837,8 +837,8 @@
     "source_type": "arXiv",
     "source_url": "http://arxiv.org/abs/2608.24314v2",
     "source_title": "Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight",
-    "x": 45.73451516749219,
-    "y": -140.75636441168274
+    "x": 42.026311234992825,
+    "y": -129.3436862161409
    },
    {
     "id": "kc-6cf9180e84",
@@ -850,8 +850,8 @@
     "source_type": "arXiv",
     "source_url": "http://arxiv.org/abs/2608.24314v2",
     "source_title": "Benchmarking LLM Judges for Voice-Agent Evaluation: Reliability, Calibration, and Human Oversight",
-    "x": 86.99221733928599,
-    "y": -119.73451516749223
+    "x": 79.93879431177632,
+    "y": -110.02631123499287
    },
    {
     "id": "kc-d088138d8d",
@@ -863,8 +863,8 @@
     "source_type": "arXiv",
     "source_url": "http://arxiv.org/abs/2605.11209v1",
     "source_title": "Measuring Five-Nines Reliability: Sample-Efficient LLM Evaluation in Saturated Benchmarks",
-    "x": 119.7345151674922,
-    "y": -86.99221733928606
+    "x": 110.02631123499283,
+    "y": -79.93879431177638
    },
    {
     "id": "kc-2a986f3602",
@@ -876,8 +876,8 @@
     "source_type": "arXiv",
     "source_url": "http://arxiv.org/abs/2605.11209v1",
     "source_title": "Measuring Five-Nines Reliability: Sample-Efficient LLM Evaluation in Saturated Benchmarks",
-    "x": 140.7563644116827,
-    "y": -45.73451516749225
+    "x": 129.34368621614087,
+    "y": -42.026311234992875
    },
    {
     "id": "kc-a6d74dd9be",
@@ -889,7 +889,7 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1056/nejmoa1607141",
     "source_title": "Semaglutide and Cardiovascular Outcomes in Patients with Type 2 Diabetes",
-    "x": 141.0,
+    "x": 125.0,
     "y": 0.0
    },
    {
@@ -902,8 +902,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1056/nejmoa1607141",
     "source_title": "Semaglutide and Cardiovascular Outcomes in Patients with Type 2 Diabetes",
-    "x": 135.7713375160397,
-    "y": 38.04134473314042
+    "x": 120.36466091847491,
+    "y": 33.72459639462804
    },
    {
     "id": "kc-35b4b618bf",
@@ -915,8 +915,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1186/s40001-025-03124-y",
     "source_title": "Effect of semaglutide on arrhythmic, major cardiovascular, and renal outcomes in patients with overweight or obesity: a systematic review and meta-analysis",
-    "x": 120.47313604105489,
-    "y": 73.26133695499614
+    "x": 106.80242556831107,
+    "y": 64.94799375442919
    },
    {
     "id": "kc-e8bb7fbabe",
@@ -928,8 +928,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1186/s40001-025-03124-y",
     "source_title": "Effect of semaglutide on arrhythmic, major cardiovascular, and renal outcomes in patients with overweight or obesity: a systematic review and meta-analysis",
-    "x": 96.23999319383023,
-    "y": 103.04787096321549
+    "x": 85.31914290233176,
+    "y": 91.3544955347655
    },
    {
     "id": "kc-654abd1633",
@@ -941,8 +941,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1038/s44325-026-00146-1",
     "source_title": "Semaglutide cardiovascular outcomes align more closely with attained dose than achieved weight loss",
-    "x": 64.86917032009246,
-    "y": 125.19181579473491
+    "x": 57.50812971639402,
+    "y": 110.9856523002969
    },
    {
     "id": "kc-4191ecc111",
@@ -954,8 +954,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1038/s44325-026-00146-1",
     "source_title": "Semaglutide cardiovascular outcomes align more closely with attained dose than achieved weight loss",
-    "x": 28.68729784042136,
-    "y": 138.05085636320754
+    "x": 25.43200163157922,
+    "y": 122.38551096029036
    },
    {
     "id": "kc-e21ae66411",
@@ -967,8 +967,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1056/nejmoa1607141",
     "source_title": "Semaglutide and Cardiovascular Outcomes in Patients with Type 2 Diabetes",
-    "x": -9.622180284418594,
-    "y": 140.671296455866
+    "x": -8.53030167058386,
+    "y": 124.70859614881739
    },
    {
     "id": "kc-93230ec515",
@@ -980,8 +980,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1056/nejmoa1607141",
     "source_title": "Semaglutide and Cardiovascular Outcomes in Patients with Type 2 Diabetes",
-    "x": -47.21802531610905,
-    "y": 132.8587900187537
+    "x": -41.85995152137327,
+    "y": 117.78261526485257
    },
    {
     "id": "kc-5f6e6aebc3",
@@ -993,8 +993,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.ijcard.2025.133683",
     "source_title": "Effects of oral semaglutide on cardiovascular outcomes: A systematic review and meta-analysis",
-    "x": -81.31192541819625,
-    "y": 115.19275491447233
+    "x": -72.08504026435838,
+    "y": 102.12123662630526
    },
    {
     "id": "kc-63274234f3",
@@ -1006,8 +1006,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.ijcard.2025.133683",
     "source_title": "Effects of oral semaglutide on cardiovascular outcomes: A systematic review and meta-analysis",
-    "x": -109.37529198932317,
-    "y": 88.98340014997346
+    "x": -96.96391133805245,
+    "y": 78.88599304075662
    },
    {
     "id": "kc-c76b16142b",
@@ -1019,8 +1019,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1038/s41366-024-01646-9",
     "source_title": "Semaglutide effects on safety and cardiovascular outcomes in patients with overweight or obesity: a systematic review and meta-analysis",
-    "x": -129.3267935122689,
-    "y": 56.17455366832004
+    "x": -114.65141268818164,
+    "y": 49.800136230780176
    },
    {
     "id": "kc-ef573eb779",
@@ -1032,8 +1032,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.3389/fmed.2026.1764664",
     "source_title": "Tirzepatide vs. semaglutide for obesity, glycemic control, and cardiovascular outcomes: a narrative review of clinical trials",
-    "x": -139.6867183911226,
-    "y": 19.19949752257084
+    "x": -123.83574325454133,
+    "y": 17.020831137030886
    },
    {
     "id": "kc-54ee3cf62b",
@@ -1045,8 +1045,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.3389/fmed.2026.1764664",
     "source_title": "Tirzepatide vs. semaglutide for obesity, glycemic control, and cardiovascular outcomes: a narrative review of clinical trials",
-    "x": -139.68671839112264,
-    "y": -19.19949752257074
+    "x": -123.83574325454134,
+    "y": -17.0208311370308
    },
    {
     "id": "kc-9920f75156",
@@ -1058,8 +1058,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.54448/ijn25207",
     "source_title": "Investigation of clinical outcomes on the oral or injectable use of semaglutide and cardiovascular risks: a systematic review",
-    "x": -129.32679351226886,
-    "y": -56.17455366832006
+    "x": -114.65141268818162,
+    "y": -49.8001362307802
    },
    {
     "id": "kc-5d5dc8cda3",
@@ -1071,8 +1071,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.54448/ijn25207",
     "source_title": "Investigation of clinical outcomes on the oral or injectable use of semaglutide and cardiovascular risks: a systematic review",
-    "x": -109.37529198932319,
-    "y": -88.98340014997343
+    "x": -96.96391133805247,
+    "y": -78.88599304075659
    },
    {
     "id": "kc-a6dd8a3bb3",
@@ -1084,8 +1084,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1111/dom.70145/v1/review2",
     "source_title": "Review for \"The impact of semaglutide on peri‐operative cardiovascular outcomes in diabetes\"",
-    "x": -81.31192541819627,
-    "y": -115.19275491447232
+    "x": -72.0850402643584,
+    "y": -102.12123662630525
    },
    {
     "id": "kc-11865523ca",
@@ -1097,8 +1097,8 @@
     "source_type": "Hacker News",
     "source_url": "https://diabetesjournals.org/care/article/47/8/1360/156810/Semaglutide-and-Cardiovascular-Outcomes-by",
     "source_title": "Semaglutide and Cardiovascular Outcomes in Obese but Non-Diabetic People",
-    "x": -47.21802531610908,
-    "y": -132.85879001875367
+    "x": -41.8599515213733,
+    "y": -117.78261526485255
    },
    {
     "id": "kc-0b01e6fa6f",
@@ -1110,8 +1110,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1056/nejmoa2307563",
     "source_title": "Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes",
-    "x": -9.622180284418535,
-    "y": -140.67129645586604
+    "x": -8.530301670583809,
+    "y": -124.7085961488174
    },
    {
     "id": "kc-023676a56e",
@@ -1123,8 +1123,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1056/nejmoa2307563",
     "source_title": "Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes",
-    "x": 28.687297840421294,
-    "y": -138.05085636320754
+    "x": 25.432001631579162,
+    "y": -122.38551096029038
    },
    {
     "id": "kc-1f096743d8",
@@ -1136,8 +1136,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.64898/2026.04.02.26350077",
     "source_title": "Semaglutide cardiovascular outcomes align more closely with attained dose than achieved weight loss",
-    "x": 64.86917032009238,
-    "y": -125.19181579473495
+    "x": 57.50812971639395,
+    "y": -110.98565230029695
    },
    {
     "id": "kc-1a0c073c27",
@@ -1149,8 +1149,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.64898/2026.04.02.26350077",
     "source_title": "Semaglutide cardiovascular outcomes align more closely with attained dose than achieved weight loss",
-    "x": 96.23999319383024,
-    "y": -103.04787096321549
+    "x": 85.31914290233178,
+    "y": -91.3544955347655
    },
    {
     "id": "kc-df61ada8a4",
@@ -1162,8 +1162,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.25934/pr00012016",
     "source_title": "Semaglutide Cardiovascular Outcomes Trial in Patients With Type 2 Diabetes",
-    "x": 120.47313604105489,
-    "y": -73.26133695499614
+    "x": 106.80242556831107,
+    "y": -64.94799375442919
    },
    {
     "id": "kc-8093870e28",
@@ -1175,8 +1175,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.25934/pr00012016",
     "source_title": "Semaglutide Cardiovascular Outcomes Trial in Patients With Type 2 Diabetes",
-    "x": 135.77133751603967,
-    "y": -38.041344733140555
+    "x": 120.36466091847488,
+    "y": -33.72459639462815
    },
    {
     "id": "kc-ea443186e0",
@@ -1188,7 +1188,7 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.62441/nano-ntp.v20i6.34",
     "source_title": "Mitigating Catastrophic Forgetting in Continual Learning for Natural Language Processing Tasks",
-    "x": 116.0,
+    "x": 105.0,
     "y": 0.0
    },
    {
@@ -1201,8 +1201,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.32604/cmes.2026.092192",
     "source_title": "Catastrophic Forgetting in Large Language Models: From Mechanistic Understanding to Robust Continual Learning—A Systematic Review",
-    "x": 112.62925082142203,
-    "y": 27.760617057356697
+    "x": 101.94889082973546,
+    "y": 25.128144750193563
    },
    {
     "id": "kc-a38f76eb40",
@@ -1214,8 +1214,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.32604/cmes.2026.092192",
     "source_title": "Catastrophic Forgetting in Large Language Models: From Mechanistic Understanding to Robust Continual Learning—A Systematic Review",
-    "x": 102.71289897577235,
-    "y": 53.90788795707714
+    "x": 92.97288269358704,
+    "y": 48.795933064595694
    },
    {
     "id": "kc-0db0ece73e",
@@ -1227,8 +1227,8 @@
     "source_type": "arXiv",
     "source_url": "https://doi.org/10.48550/arxiv.1908.01091",
     "source_title": "Toward Understanding Catastrophic Forgetting in Continual Learning",
-    "x": 86.82724678784773,
-    "y": 76.92222835593225
+    "x": 78.59362855796562,
+    "y": 69.62787911528349
    },
    {
     "id": "kc-0eebf18563",
@@ -1240,8 +1240,8 @@
     "source_type": "arXiv",
     "source_url": "https://doi.org/10.48550/arxiv.1908.01091",
     "source_title": "Toward Understanding Catastrophic Forgetting in Continual Learning",
-    "x": 65.8955106208141,
-    "y": 95.46612844366413
+    "x": 59.646798406771374,
+    "y": 86.41330591883391
    },
    {
     "id": "kc-94c6c34b80",
@@ -1253,8 +1253,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.17918/00011156",
     "source_title": "Memory that lasts",
-    "x": 41.134166896934126,
-    "y": 108.46188415150812
+    "x": 37.23351313946623,
+    "y": 98.17670548196855
    },
    {
     "id": "kc-9a86f26ee5",
@@ -1266,8 +1266,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.17918/00011156",
     "source_title": "Memory that lasts",
-    "x": 13.982254909617469,
-    "y": 115.15422939537426
+    "x": 12.656351426808916,
+    "y": 104.23443178029567
    },
    {
     "id": "kc-5f2b708f6f",
@@ -1279,8 +1279,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.36227/techrxiv.173886426.63028528/v1",
     "source_title": "Continual Learning: Overcoming Catastrophic Forgetting for Adaptive AI Systems",
-    "x": -13.982254909617454,
-    "y": 115.15422939537426
+    "x": -12.656351426808902,
+    "y": 104.23443178029567
    },
    {
     "id": "kc-e65cebd138",
@@ -1292,8 +1292,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.36227/techrxiv.173886426.63028528/v1",
     "source_title": "Continual Learning: Overcoming Catastrophic Forgetting for Adaptive AI Systems",
-    "x": -41.13416689693411,
-    "y": 108.46188415150812
+    "x": -37.233513139466226,
+    "y": 98.17670548196855
    },
    {
     "id": "kc-7cfd4be640",
@@ -1305,8 +1305,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.33612/diss.625549871",
     "source_title": "Continual lifelong learning in neural systems",
-    "x": -65.89551062081406,
-    "y": 95.46612844366415
+    "x": -59.646798406771346,
+    "y": 86.41330591883393
    },
    {
     "id": "kc-aa780fc43f",
@@ -1318,8 +1318,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.neunet.2019.01.012",
     "source_title": "Continual lifelong learning with neural networks: A review",
-    "x": -86.82724678784774,
-    "y": 76.92222835593225
+    "x": -78.59362855796563,
+    "y": 69.62787911528349
    },
    {
     "id": "kc-d08c3713b2",
@@ -1331,8 +1331,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.neunet.2019.01.012",
     "source_title": "Continual lifelong learning with neural networks: A review",
-    "x": -102.7128989757723,
-    "y": 53.907887957077214
+    "x": -92.97288269358701,
+    "y": 48.79593306459575
    },
    {
     "id": "kc-3af64b1f05",
@@ -1344,8 +1344,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.14569/ijacsa.2025.0160414",
     "source_title": "Mitigating Catastrophic Forgetting in Continual Learning Using the Gradient-Based Approach: A Literature Review",
-    "x": -112.62925082142203,
-    "y": 27.76061705735669
+    "x": -101.94889082973546,
+    "y": 25.128144750193556
    },
    {
     "id": "kc-8736732c7d",
@@ -1357,8 +1357,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.14569/ijacsa.2025.0160414",
     "source_title": "Mitigating Catastrophic Forgetting in Continual Learning Using the Gradient-Based Approach: A Literature Review",
-    "x": -116.0,
-    "y": -3.730844547249797e-14
+    "x": -105.0,
+    "y": -3.377057564320937e-14
    },
    {
     "id": "kc-456575c107",
@@ -1370,8 +1370,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=47552974",
     "source_title": "Using Catastrophic Forgetting as a Knowledge Topology Probe",
-    "x": -112.62925082142205,
-    "y": -27.76061705735666
+    "x": -101.94889082973548,
+    "y": -25.12814475019353
    },
    {
     "id": "kc-a774b7c48c",
@@ -1383,8 +1383,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=47552974",
     "source_title": "Using Catastrophic Forgetting as a Knowledge Topology Probe",
-    "x": -102.71289897577238,
-    "y": -53.907887957077094
+    "x": -92.97288269358707,
+    "y": -48.795933064595644
    },
    {
     "id": "kc-7f2cf8b5b7",
@@ -1396,8 +1396,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=50219762",
     "source_title": "Show HN: Benchmarks of continual learning model trained for a month on a laptop",
-    "x": -86.82724678784776,
-    "y": -76.92222835593222
+    "x": -78.59362855796563,
+    "y": -69.62787911528348
    },
    {
     "id": "kc-7ca3ec5314",
@@ -1409,8 +1409,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=50219762",
     "source_title": "Show HN: Benchmarks of continual learning model trained for a month on a laptop",
-    "x": -65.8955106208141,
-    "y": -95.46612844366413
+    "x": -59.646798406771374,
+    "y": -86.41330591883391
    },
    {
     "id": "kc-04d83d7bb3",
@@ -1422,8 +1422,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=47259384",
     "source_title": "We don't need continual learning for AGI. What top labs are currently doing",
-    "x": -41.13416689693416,
-    "y": -108.4618841515081
+    "x": -37.23351313946627,
+    "y": -98.17670548196854
    },
    {
     "id": "kc-1b3a360fa1",
@@ -1435,8 +1435,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=47259384",
     "source_title": "We don't need continual learning for AGI. What top labs are currently doing",
-    "x": -13.982254909617534,
-    "y": -115.15422939537426
+    "x": -12.656351426808975,
+    "y": -104.23443178029567
    },
    {
     "id": "kc-f03c909328",
@@ -1448,8 +1448,8 @@
     "source_type": "arXiv",
     "source_url": "https://arxiv.org/abs/2509.10518",
     "source_title": "A Pipeline for Continual Learning Without Catastrophic Forgetting in LLMs",
-    "x": 13.982254909617492,
-    "y": -115.15422939537426
+    "x": 12.656351426808936,
+    "y": -104.23443178029567
    },
    {
     "id": "kc-2192758123",
@@ -1461,8 +1461,8 @@
     "source_type": "arXiv",
     "source_url": "https://doi.org/10.48550/arxiv.1904.00310",
     "source_title": "Learn to Grow: A Continual Structure Learning Framework for Overcoming Catastrophic Forgetting",
-    "x": 41.134166896934126,
-    "y": -108.46188415150812
+    "x": 37.23351313946623,
+    "y": -98.17670548196855
    },
    {
     "id": "kc-fe79cc687a",
@@ -1474,8 +1474,8 @@
     "source_type": "arXiv",
     "source_url": "https://doi.org/10.48550/arxiv.1904.00310",
     "source_title": "Learn to Grow: A Continual Structure Learning Framework for Overcoming Catastrophic Forgetting",
-    "x": 65.89551062081395,
-    "y": -95.46612844366422
+    "x": 59.646798406771254,
+    "y": -86.41330591883398
    },
    {
     "id": "kc-5587a179f6",
@@ -1487,8 +1487,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/b978-0-443-15754-7.00073-0",
     "source_title": "Continual learning and catastrophic forgetting",
-    "x": 86.82724678784768,
-    "y": -76.92222835593228
+    "x": 78.59362855796557,
+    "y": -69.62787911528353
    },
    {
     "id": "kc-a18e455b10",
@@ -1500,8 +1500,8 @@
     "source_type": "arXiv",
     "source_url": "https://openalex.org/W3123422770",
     "source_title": "Does Continual Learning = Catastrophic Forgetting?",
-    "x": 102.71289897577236,
-    "y": -53.907887957077136
+    "x": 92.97288269358705,
+    "y": -48.79593306459568
    },
    {
     "id": "kc-515fe243a5",
@@ -1513,8 +1513,8 @@
     "source_type": "arXiv",
     "source_url": "https://openalex.org/W3123422770",
     "source_title": "Does Continual Learning = Catastrophic Forgetting?",
-    "x": 112.62925082142203,
-    "y": -27.760617057356704
+    "x": 101.94889082973546,
+    "y": -25.12814475019357
    },
    {
     "id": "kc-50384971f8",
@@ -1526,7 +1526,7 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.64388/ire1726363",
     "source_title": "Retrieval-Augmented Generation (RAG) for Large Language Models: A Review of Retrieval, Generation and Evaluation Techniques",
-    "x": 127.0,
+    "x": 129.0,
     "y": 0.0
    },
    {
@@ -1539,8 +1539,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.64388/ire1726363",
     "source_title": "Retrieval-Augmented Generation (RAG) for Large Language Models: A Review of Retrieval, Generation and Evaluation Techniques",
-    "x": 119.34096283981037,
-    "y": 43.436558202359926
+    "x": 121.22034808138218,
+    "y": 44.120598489011265
    },
    {
     "id": "kc-fef810a6ae",
@@ -1552,8 +1552,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1109/sami68106.2026.11420463",
     "source_title": "Evaluation of Large Language Models Enhanced with Retrieval-Augmented Generation: A literature review",
-    "x": 97.28764427611021,
-    "y": 81.63402643019049
+    "x": 98.81973316234816,
+    "y": 82.91960164956356
    },
    {
     "id": "kc-bf75869435",
@@ -1565,8 +1565,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.18653/v1/2025.findings-naacl.157",
     "source_title": "MIRAGE: A Metric-Intensive Benchmark for Retrieval-Augmented Generation Evaluation",
-    "x": 63.500000000000014,
-    "y": 109.9852262806237
+    "x": 64.50000000000001,
+    "y": 111.71727708819257
    },
    {
     "id": "kc-19d8f43d37",
@@ -1578,8 +1578,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.18653/v1/2025.findings-naacl.157",
     "source_title": "MIRAGE: A Metric-Intensive Benchmark for Retrieval-Augmented Generation Evaluation",
-    "x": 22.053318563700163,
-    "y": 125.07058463255042
+    "x": 22.400614919034023,
+    "y": 127.04020013857483
    },
    {
     "id": "kc-f289a2b5a9",
@@ -1591,8 +1591,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.5220/0013065700003838",
     "source_title": "Benchmarking of Retrieval Augmented Generation: A Comprehensive Systematic Literature Review on Evaluation Dimensions, Evaluation Metrics and Datasets",
-    "x": -22.05331856370015,
-    "y": 125.07058463255042
+    "x": -22.40061491903401,
+    "y": 127.04020013857483
    },
    {
     "id": "kc-ad8f8b69ac",
@@ -1604,8 +1604,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.5220/0013065700003838",
     "source_title": "Benchmarking of Retrieval Augmented Generation: A Comprehensive Systematic Literature Review on Evaluation Dimensions, Evaluation Metrics and Datasets",
-    "x": -63.49999999999997,
-    "y": 109.98522628062372
+    "x": -64.49999999999997,
+    "y": 111.71727708819259
    },
    {
     "id": "kc-c54063a605",
@@ -1617,8 +1617,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.18653/v1/2025.findings-naacl.157",
     "source_title": "MIRAGE: A Metric-Intensive Benchmark for Retrieval-Augmented Generation Evaluation",
-    "x": -97.2876442761102,
-    "y": 81.63402643019052
+    "x": -98.81973316234814,
+    "y": 82.91960164956359
    },
    {
     "id": "kc-3d88c75a87",
@@ -1630,8 +1630,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.2196/98495",
     "source_title": "Applications, Technical Characteristics, and Evaluation Approaches of Retrieval-Augmented Generation in Nursing: Scoping Review",
-    "x": -119.34096283981036,
-    "y": 43.43655820235995
+    "x": -121.22034808138217,
+    "y": 44.120598489011286
    },
    {
     "id": "kc-53f6519e49",
@@ -1643,8 +1643,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.2196/98495",
     "source_title": "Applications, Technical Characteristics, and Evaluation Approaches of Retrieval-Augmented Generation in Nursing: Scoping Review",
-    "x": -127.0,
-    "y": 1.5553014349171386e-14
+    "x": -129.0,
+    "y": 1.5797943709000856e-14
    },
    {
     "id": "kc-822f488f2a",
@@ -1656,8 +1656,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=41583460",
     "source_title": "Show HN: Cortex Click – LLM-Driven Developer Marketing Platform",
-    "x": -119.34096283981037,
-    "y": -43.43655820235992
+    "x": -121.22034808138218,
+    "y": -44.12059848901126
    },
    {
     "id": "kc-be8e4b0212",
@@ -1669,8 +1669,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=41583460",
     "source_title": "Show HN: Cortex Click – LLM-Driven Developer Marketing Platform",
-    "x": -97.28764427611026,
-    "y": -81.63402643019045
+    "x": -98.8197331623482,
+    "y": -82.91960164956352
    },
    {
     "id": "kc-a8214ca652",
@@ -1682,8 +1682,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=42299349",
     "source_title": "I looked at 1000s of RAG queries to figure out the problem with semantic search",
-    "x": -63.50000000000006,
-    "y": -109.98522628062368
+    "x": -64.50000000000006,
+    "y": -111.71727708819255
    },
    {
     "id": "kc-a2c6d35353",
@@ -1695,8 +1695,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=42299349",
     "source_title": "I looked at 1000s of RAG queries to figure out the problem with semantic search",
-    "x": -22.053318563700152,
-    "y": -125.07058463255042
+    "x": -22.400614919034012,
+    "y": -127.04020013857483
    },
    {
     "id": "kc-8d4f9f9e03",
@@ -1708,8 +1708,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.48448/xra9-a775",
     "source_title": "A Pipeline to Bootstrap the Evaluation of Retrieval-Augmented Generation for the Automation of Systematic Reviews in Computer Science",
-    "x": 22.053318563700106,
-    "y": -125.07058463255044
+    "x": 22.400614919033966,
+    "y": -127.04020013857485
    },
    {
     "id": "kc-f7b38c74d7",
@@ -1721,8 +1721,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.48448/xra9-a775",
     "source_title": "A Pipeline to Bootstrap the Evaluation of Retrieval-Augmented Generation for the Automation of Systematic Reviews in Computer Science",
-    "x": 63.499999999999915,
-    "y": -109.98522628062376
+    "x": 64.49999999999991,
+    "y": -111.71727708819263
    },
    {
     "id": "kc-c886dba568",
@@ -1734,8 +1734,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.34808/tq2025/29.3/a",
     "source_title": "An Analysis of Retrieval-Augmented Generation: A Systematic Review Addressing Architectures, Components, and Evaluation",
-    "x": 97.28764427611019,
-    "y": -81.63402643019053
+    "x": 98.81973316234813,
+    "y": -82.9196016495636
    },
    {
     "id": "kc-b9a0b6002a",
@@ -1747,8 +1747,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.34808/tq2025/29.3/a",
     "source_title": "An Analysis of Retrieval-Augmented Generation: A Systematic Review Addressing Architectures, Components, and Evaluation",
-    "x": 119.34096283981037,
-    "y": -43.43655820235991
+    "x": 121.22034808138218,
+    "y": -44.12059848901125
    },
    {
     "id": "kc-fe20d1a422",
@@ -1760,7 +1760,7 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.55248/gengpi.5.1224.3512",
     "source_title": "Federated Learning and Data Privacy: A Review of Challenges and Opportunities",
-    "x": 117.0,
+    "x": 103.0,
     "y": 0.0
    },
    {
@@ -1773,8 +1773,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.55248/gengpi.5.1224.3512",
     "source_title": "Federated Learning and Data Privacy: A Review of Challenges and Opportunities",
-    "x": 114.26460501808013,
-    "y": 25.151541504689817
+    "x": 100.59191723813892,
+    "y": 22.14195534173548
    },
    {
     "id": "kc-f6e4bc3035",
@@ -1786,8 +1786,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.compag.2025.110048",
     "source_title": "Agricultural data privacy and federated learning: A review of challenges and opportunities",
-    "x": 106.18632410150197,
-    "y": 49.127024882550955
+    "x": 93.48026822610858,
+    "y": 43.24857746070725
    },
    {
     "id": "kc-8bf274923f",
@@ -1799,8 +1799,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.compag.2025.110048",
     "source_title": "Agricultural data privacy and federated learning: A review of challenges and opportunities",
-    "x": 93.14288868756032,
-    "y": 70.80538317767054
+    "x": 81.9975857676813,
+    "y": 62.33294416495782
    },
    {
     "id": "kc-968f633535",
@@ -1812,8 +1812,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1145/3460427",
     "source_title": "A Comprehensive Survey of Privacy-preserving Federated Learning: A Taxonomy, Review, and Future Directions",
-    "x": 75.74419531947385,
-    "y": 89.17296044993347
+    "x": 66.68078733252825,
+    "y": 78.50269167814656
    },
    {
     "id": "kc-be6426dc12",
@@ -1825,8 +1825,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1145/3460427",
     "source_title": "A Comprehensive Survey of Privacy-preserving Federated Learning: A Taxonomy, Review, and Future Directions",
-    "x": 54.803787561875446,
-    "y": 103.37090920018468
+    "x": 48.24606939207838,
+    "y": 91.00174057794037
    },
    {
     "id": "kc-d26826bbb1",
@@ -1838,8 +1838,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1007/978-3-030-63076-8",
     "source_title": "Federated Learning: Privacy and Incentive",
-    "x": 31.300815607918828,
-    "y": 112.73534912474909
+    "x": 27.555418868509737,
+    "y": 99.24564922947997
    },
    {
     "id": "kc-8189befcad",
@@ -1851,8 +1851,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=49901420",
     "source_title": "Ask HN: How do you maintain depth of understanding and velocity when using AI?",
-    "x": 6.334252304493861,
-    "y": 116.8284094205815
+    "x": 5.576307584298013,
+    "y": 102.84894162666575
    },
    {
     "id": "kc-228efdc52c",
@@ -1864,8 +1864,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=49901420",
     "source_title": "Ask HN: How do you maintain depth of understanding and velocity when using AI?",
-    "x": -18.928493596673473,
-    "y": 115.45870313735855
+    "x": -16.663545644934768,
+    "y": 101.64313182177719
    },
    {
     "id": "kc-7251119468",
@@ -1877,8 +1877,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.21203/rs.3.rs-4846662/v1",
     "source_title": "SPM-FL: A Federated Learning Privacy Protection Mechanism Based on Local Differential Privacy",
-    "x": -43.30616417476997,
-    "y": 108.6902762185646
+    "x": -38.12423000001117,
+    "y": 95.68460214112953
    },
    {
     "id": "kc-70d197cbbf",
@@ -1890,8 +1890,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.21203/rs.3.rs-4846662/v1",
     "source_title": "SPM-FL: A Federated Learning Privacy Protection Mechanism Based on Local Differential Privacy",
-    "x": -65.65888664739873,
-    "y": 96.83961278435619
+    "x": -57.802267732325376,
+    "y": 85.25196681015973
    },
    {
     "id": "kc-728f7b88a1",
@@ -1903,8 +1903,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1002/itl2.499/v1/review1",
     "source_title": "Review for \"Protecting health monitoring privacy in fitness training: A federated learning framework based on personalized differential privacy\"",
-    "x": -84.94147255500629,
-    "y": 80.46083668585055
+    "x": -74.77753566808245,
+    "y": 70.83304426190263
    },
    {
     "id": "kc-2313ab1977",
@@ -1916,8 +1916,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.21203/rs.3.rs-3525508/v1",
     "source_title": "Privacy-Friendly IoT: Does federated learning guarantee privacy?",
-    "x": -100.25228961160795,
-    "y": 60.31980128971153
+    "x": -88.25628914526169,
+    "y": 53.10204728923323
    },
    {
     "id": "kc-300348fa02",
@@ -1929,8 +1929,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.21203/rs.3.rs-3525508/v1",
     "source_title": "Privacy-Friendly IoT: Does federated learning guarantee privacy?",
-    "x": -110.87542102838789,
-    "y": 37.35827902590963
+    "x": -97.60827663182866,
+    "y": 32.888057604005915
    },
    {
     "id": "kc-84d0aa9125",
@@ -1942,8 +1942,8 @@
     "source_type": "Hacker News",
     "source_url": "https://github.com/nerv-bit/nerv",
     "source_title": "Show HN: A private, PQ-secure, infinitely scalable blockchain[fully open-source]",
-    "x": -116.31414098706007,
-    "y": 12.649925155601204
+    "x": -102.39620958689903,
+    "y": 11.136258897666018
    },
    {
     "id": "kc-a70993930a",
@@ -1955,8 +1955,8 @@
     "source_type": "Hacker News",
     "source_url": "https://github.com/nerv-bit/nerv",
     "source_title": "Show HN: A private, PQ-secure, infinitely scalable blockchain[fully open-source]",
-    "x": -116.31414098706009,
-    "y": -12.649925155601125
+    "x": -102.39620958689905,
+    "y": -11.136258897665948
    },
    {
     "id": "kc-95fe2281b4",
@@ -1968,8 +1968,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.55248/gengpi.5.1224.3512",
     "source_title": "Federated Learning and Data Privacy: A Review of Challenges and Opportunities",
-    "x": -110.87542102838789,
-    "y": -37.35827902590965
+    "x": -97.60827663182866,
+    "y": -32.88805760400594
    },
    {
     "id": "kc-cc3ffcdcd9",
@@ -1981,8 +1981,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.3390/ijerph20156539",
     "source_title": "A Review of Privacy Enhancement Methods for Federated Learning in Healthcare Systems",
-    "x": -100.25228961160794,
-    "y": -60.319801289711556
+    "x": -88.25628914526169,
+    "y": -53.10204728923325
    },
    {
     "id": "kc-228bc3c9ad",
@@ -1994,8 +1994,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.3390/ijerph20156539",
     "source_title": "A Review of Privacy Enhancement Methods for Federated Learning in Healthcare Systems",
-    "x": -84.94147255500633,
-    "y": -80.4608366858505
+    "x": -74.77753566808249,
+    "y": -70.83304426190259
    },
    {
     "id": "kc-76df6489fb",
@@ -2007,8 +2007,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.compag.2025.110048",
     "source_title": "Agricultural data privacy and federated learning: A review of challenges and opportunities",
-    "x": -65.65888664739876,
-    "y": -96.83961278435618
+    "x": -57.8022677323254,
+    "y": -85.25196681015971
    },
    {
     "id": "kc-fb8a0ac8fc",
@@ -2020,8 +2020,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.compag.2025.110048",
     "source_title": "Agricultural data privacy and federated learning: A review of challenges and opportunities",
-    "x": -43.30616417476999,
-    "y": -108.69027621856459
+    "x": -38.12423000001119,
+    "y": -95.68460214112952
    },
    {
     "id": "kc-c4c7116d74",
@@ -2033,8 +2033,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1007/978-3-030-70604-3_2",
     "source_title": "A Review of Privacy-Preserving Federated Learning for the Internet-of-Things",
-    "x": -18.928493596673476,
-    "y": -115.45870313735855
+    "x": -16.66354564493477,
+    "y": -101.64313182177719
    },
    {
     "id": "kc-f30842db71",
@@ -2046,8 +2046,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1007/978-981-19-8692-5_5",
     "source_title": "Differential Privacy in Federated Learning",
-    "x": 6.334252304493754,
-    "y": -116.8284094205815
+    "x": 5.57630758429792,
+    "y": -102.84894162666576
    },
    {
     "id": "kc-bed8d40d59",
@@ -2059,8 +2059,8 @@
     "source_type": "Hacker News",
     "source_url": "https://github.com/poga/awesome-federated-learning",
     "source_title": "Resources list for federated learning and privacy in machine learning",
-    "x": 31.30081560791875,
-    "y": -112.7353491247491
+    "x": 27.55541886850967,
+    "y": -99.24564922947998
    },
    {
     "id": "kc-edd1a9ec45",
@@ -2072,8 +2072,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/b978-0-443-36322-1.00029-8",
     "source_title": "Federated learning, privacy and accuracy",
-    "x": 54.80378756187547,
-    "y": -103.37090920018467
+    "x": 48.246069392078404,
+    "y": -91.00174057794035
    },
    {
     "id": "kc-41e3ee5c61",
@@ -2085,8 +2085,8 @@
     "source_type": "arXiv",
     "source_url": "https://doi.org/10.48550/arxiv.2511.02785",
     "source_title": "Enhancing Federated Learning Privacy with QUBO",
-    "x": 75.74419531947386,
-    "y": -89.17296044993344
+    "x": 66.68078733252827,
+    "y": -78.50269167814653
    },
    {
     "id": "kc-5d861a1414",
@@ -2098,8 +2098,8 @@
     "source_type": "arXiv",
     "source_url": "https://doi.org/10.48550/arxiv.2511.02785",
     "source_title": "Enhancing Federated Learning Privacy with QUBO",
-    "x": 93.14288868756034,
-    "y": -70.80538317767049
+    "x": 81.99758576768133,
+    "y": -62.33294416495779
    },
    {
     "id": "kc-db18afb75c",
@@ -2111,8 +2111,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1016/j.cose.2024.103715",
     "source_title": "Efficient federated learning privacy preservation method with heterogeneous differential privacy",
-    "x": 106.18632410150195,
-    "y": -49.127024882551
+    "x": 93.48026822610856,
+    "y": -43.24857746070729
    },
    {
     "id": "kc-f1c59b59fd",
@@ -2124,8 +2124,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1007/s10115-024-02285-2",
     "source_title": "Trustworthy federated learning: privacy, security, and beyond",
-    "x": 114.26460501808013,
-    "y": -25.151541504689853
+    "x": 100.59191723813892,
+    "y": -22.14195534173551
    },
    {
     "id": "kc-a5353d9d12",
@@ -2137,7 +2137,7 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.68159/e795301159",
     "source_title": "Graph Neural Networks for Materials Property Prediction: A Decadal Review of Advances and Limits",
-    "x": 118.0,
+    "x": 110.0,
     "y": 0.0
    },
    {
@@ -2150,8 +2150,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.68159/e795301159",
     "source_title": "Graph Neural Networks for Materials Property Prediction: A Decadal Review of Advances and Limits",
-    "x": 109.01778483633184,
-    "y": 45.15664501908059
+    "x": 101.62674857624154,
+    "y": 42.095177560159875
    },
    {
     "id": "kc-90a600bf18",
@@ -2163,8 +2163,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1002/eng2.12854/v2/review1",
     "source_title": "Review for \"Preserving node similarity adversarial learning graph representation with graph neural network\"",
-    "x": 83.43860018001261,
-    "y": 83.4386001800126
+    "x": 77.78174593052023,
+    "y": 77.78174593052022
    },
    {
     "id": "kc-58d0feb9bb",
@@ -2176,8 +2176,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.68159/e795301159",
     "source_title": "Graph Neural Networks for Materials Property Prediction: A Decadal Review of Advances and Limits",
-    "x": 45.1566450190806,
-    "y": 109.01778483633184
+    "x": 42.09517756015988,
+    "y": 101.62674857624154
    },
    {
     "id": "kc-cfb830afc0",
@@ -2189,8 +2189,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.20517/jmi.2025.42",
     "source_title": "Advances in graph neural networks for alloy design and properties predictions: a review",
-    "x": 7.225416114969383e-15,
-    "y": 118.0
+    "x": 6.735557395310443e-15,
+    "y": 110.0
    },
    {
     "id": "kc-54e3070b92",
@@ -2202,8 +2202,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.20517/jmi.2025.42",
     "source_title": "Advances in graph neural networks for alloy design and properties predictions: a review",
-    "x": -45.156645019080585,
-    "y": 109.01778483633184
+    "x": -42.09517756015987,
+    "y": 101.62674857624154
    },
    {
     "id": "kc-774b24955f",
@@ -2215,8 +2215,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1109/access.2024.3354809",
     "source_title": "A Systematic Review of Graph Neural Network in Healthcare-Based Applications: Recent Advances, Trends, and Future Directions",
-    "x": -83.4386001800126,
-    "y": 83.43860018001261
+    "x": -77.78174593052022,
+    "y": 77.78174593052023
    },
    {
     "id": "kc-f8917c215a",
@@ -2228,8 +2228,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.1109/access.2024.3354809",
     "source_title": "A Systematic Review of Graph Neural Network in Healthcare-Based Applications: Recent Advances, Trends, and Future Directions",
-    "x": -109.01778483633184,
-    "y": 45.15664501908061
+    "x": -101.62674857624154,
+    "y": 42.09517756015989
    },
    {
     "id": "kc-00fc58d407",
@@ -2241,8 +2241,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.3389/fnins.2025.1623141",
     "source_title": "Graph neural networks in Alzheimer's disease diagnosis: a review of unimodal and multimodal advances",
-    "x": -118.0,
-    "y": 1.4450832229938766e-14
+    "x": -110.0,
+    "y": 1.3471114790620885e-14
    },
    {
     "id": "kc-609ef7f963",
@@ -2254,8 +2254,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.3389/fnins.2025.1623141",
     "source_title": "Graph neural networks in Alzheimer's disease diagnosis: a review of unimodal and multimodal advances",
-    "x": -109.01778483633184,
-    "y": -45.15664501908058
+    "x": -101.62674857624155,
+    "y": -42.09517756015986
    },
    {
     "id": "kc-3bf9581371",
@@ -2267,8 +2267,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.52202/075280-0138",
     "source_title": "GraphMP: Graph Neural Network-based Motion Planning with Efficient Graph Search",
-    "x": -83.43860018001263,
-    "y": -83.4386001800126
+    "x": -77.78174593052024,
+    "y": -77.78174593052022
    },
    {
     "id": "kc-8ad7f1d7f4",
@@ -2280,8 +2280,8 @@
     "source_type": "Crossref",
     "source_url": "https://doi.org/10.52202/068431-0427",
     "source_title": "Geodesic Graph Neural Network for Efficient Graph Representation Learning",
-    "x": -45.156645019080656,
-    "y": -109.01778483633181
+    "x": -42.09517756015994,
+    "y": -101.62674857624151
    },
    {
     "id": "kc-0a4e13ce9a",
@@ -2293,8 +2293,8 @@
     "source_type": "Hacker News",
     "source_url": "https://deepmind.com/blog/article/traffic-prediction-with-advanced-graph-neural-networks",
     "source_title": "Deepmind improves the accuracy of ETAs in Google Maps",
-    "x": -2.167624834490815e-14,
-    "y": -118.0
+    "x": -2.0206672185931328e-14,
+    "y": -110.0
    },
    {
     "id": "kc-52e64794c9",
@@ -2306,8 +2306,8 @@
     "source_type": "Hacker News",
     "source_url": "https://deepmind.com/blog/article/traffic-prediction-with-advanced-graph-neural-networks",
     "source_title": "Traffic Prediction with Advanced Graph Neural Networks",
-    "x": 45.15664501908062,
-    "y": -109.01778483633183
+    "x": 42.095177560159904,
+    "y": -101.62674857624152
    },
    {
     "id": "kc-3a861aa129",
@@ -2319,8 +2319,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=30643520",
     "source_title": "Launch HN: Tensil (YC S19) – Open-Source ML Accelerators",
-    "x": 83.43860018001259,
-    "y": -83.43860018001263
+    "x": 77.7817459305202,
+    "y": -77.78174593052024
    },
    {
     "id": "kc-c90cf66db0",
@@ -2332,8 +2332,8 @@
     "source_type": "Hacker News",
     "source_url": "https://news.ycombinator.com/item?id=30643520",
     "source_title": "Launch HN: Tensil (YC S19) – Open-Source ML Accelerators",
-    "x": 109.01778483633181,
-    "y": -45.15664501908066
+    "x": 101.62674857624151,
+    "y": -42.09517756015995
    }
   ],
   "edges": [
@@ -5354,8 +5354,8 @@
   }
  ],
  "cloud": {
-  "updated": 1798181692.8767383,
-  "runner": "51742839174",
+  "updated": 1798209320.1794672,
+  "runner": "51800392606",
   "repo": "zacrisy/open-net-agent"
  }
 }
